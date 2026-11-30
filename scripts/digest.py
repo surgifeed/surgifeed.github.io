@@ -40,7 +40,7 @@ def main():
         new = [e for e in cur if e["p"] not in old]
     print("new papers:", len(new))
     if not new: print("nothing new, no emails sent"); return
-    site = os.environ.get("SITE_URL") or "https://surgifeed.github.io/surgifeed/"
+    site = os.environ.get("SITE_URL") or "https://surgifeed.github.io/"
     names = {s["id"]: s["name"] for s in json.load(open(f"{ROOT}/site/config/specialties.json"))["specialties"]}
     sign = http("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=" + fbc["apiKey"],
                 {"email": BOT, "password": os.environ["FIREBASE_BOT_PASSWORD"], "returnSecureToken": True})
