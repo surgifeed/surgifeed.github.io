@@ -17,6 +17,8 @@ check("Case report and editorial are limited", classify(["Case Reports"])[1] == 
 check("Clinical trial phases are moderate", classify(["Clinical Trial, Phase II"])[:2] == ("Clinical trial", "m"))
 check("Guideline is its own level", classify(["Practice Guideline"])[:2] == ("Guideline", "g"))
 check("Review is limited, systematic review strongest", classify(["Review"])[1] == "l" and classify(["Systematic Review"])[1] == "s")
+check("a Letter about a meta-analysis is a Letter, not strongest evidence", classify(["Systematic Review", "Meta-Analysis", "Letter"])[:2] == ("Letter", "l"))
+check("trial protocol (no results) is not counted as a trial", classify(["Clinical Trial Protocol"])[1] == "l")
 # ---- live data: every label equals the rule applied to PubMed's own publication types
 search = json.loads(get("data/search.json")[0]); byp = {e["p"]: e for e in search}
 mism = 0; n = 0
