@@ -83,10 +83,17 @@ async function badges() {
 }
 
 /* ---------- article card ---------- */
+const EVLEG = { s: "Strongest designs: systematic reviews, meta-analyses and randomised trials", g: "Guideline or consensus statement", m: "Non-randomised trial or observational study", l: "Review, case report, editorial, letter or comment", u: "PubMed does not give a study design for this paper" };
+function evTag(e) {
+  const lab = e.st || e.study_type || "", ev = e.ev;
+  if (!ev) return `<span class="tag">${esc(lab || "Article")}</span>`;
+  if (ev === "u") return '<span class="tag ev ev-u" title="' + EVLEG.u + '">Type not stated</span>';
+  return `<span class="tag ev ev-${ev}" title="${esc(EVLEG[ev])}">${ev === "s" ? "&#9733; " : ""}${esc(lab)}</span>`;
+}
 function tagsHTML(e) {
   let t = "";
   if (e.retracted) t += '<span class="tag ret">Retracted</span>';
-  t += `<span class="tag">${esc(e.st || e.study_type || "Article")}</span>`;
+  t += evTag(e);
   if (window.SFAcct && SFAcct.isRead(e.p || e.pmid)) t += '<span class="tag rd">Read</span>';
   t += (e.oa) ? '<span class="tag oa">Open access</span>' : '<span class="tag">Subscription</span>';
   return t;
@@ -162,6 +169,7 @@ function homePage() {
   const all = S.cfgSpecs.specialties;
   view(`<section class="hero"><div class="kicker">${esc(cfg.audience)}</div><h1>${esc(cfg.tagline)}</h1>
    <p class="lead">Pick a specialty. See the newest papers from its journals, read the abstract first, then go to the full text. Updated every day from PubMed.</p></section>
+   <a class="wkbanner" href="#/weekly"><b>Weekly top 5</b><span>The 5 strongest new papers in each specialty, ready for journal club. PDF and slides.</span></a>
    <h2>Specialties</h2>
    <div class="grid">${all.map(sp => { const ix = specs.find(x => x.id === sp.id); return ix ?
       `<a class="spec" href="#/s/${sp.id}"><h3>${esc(sp.name)}</h3><div class="muted small">${esc(sp.description)}</div><div class="n">${ix.journals} journals · ${ix.papers} papers</div></a>` :
@@ -175,9 +183,10 @@ function homePage() {
 function specPage(id, params) {
   const sp = S.specData[id]; if (!sp) return notFound();
   const keyToName = {}; sp.journals.forEach(j => keyToName[j.key] = j.name);
-  const f = { oa: params.get("oa") === "1", j: params.get("j") || "", per: params.get("per") || "all", st: params.get("st") || "" };
+  const f = { oa: params.get("oa") === "1", j: params.get("j") || "", per: params.get("per") || "all", st: params.get("st") || "", ev: params.get("ev") || "", sort: params.get("sort") || "new" };
   let list = S.search.filter(e => e.s.includes(id));
   const types = [...new Set(list.map(e => e.st))].sort();
+  const legend = '<p class="muted small evleg"><span class="tag ev ev-s">&#9733; Strongest</span> systematic reviews, meta-analyses, randomised trials. Labels come only from PubMed\'s own publication types. "Type not stated" means PubMed gives no design for the paper, so we do not guess.</p>';
   const fol = (follows() || []).includes(id);
   view(`<div class="crumbs"><a href="#/">Home</a> / ${esc(sp.short)}</div>
    <h1>${esc(sp.name)}</h1><p class="lead">${esc(sp.description)}</p>
@@ -185,11 +194,13 @@ function specPage(id, params) {
    <span class="muted small">Updated ${esc(fupdated(sp.updated))}</span></div>
    <h2>Journals</h2><div class="chips">${sp.journals.map(j => `<a class="chip" href="#/j/${j.key}?s=${id}">${esc(j.name)}${j.general ? ' <span class="muted">(filtered)</span>' : ""}</a>`).join("")}</div>
    <p class="muted small">General surgery journals marked "filtered" show only papers on this specialty's topics. Coverage: the newest ${S.cfgSpecs.articles_per_journal} matching papers per journal that have an abstract in PubMed.</p>
-   <h2>Latest papers</h2>
+   <h2>Latest papers</h2>${legend}
    <div class="filters">
      <label class="chk"><input type="checkbox" id="f-oa" ${f.oa ? "checked" : ""}> Open access only</label>
      <select id="f-j" aria-label="Journal"><option value="">All journals</option>${sp.journals.map(j => `<option value="${j.key}" ${f.j === j.key ? "selected" : ""}>${esc(j.name)}</option>`).join("")}</select>
      <select id="f-per" aria-label="Period">${[["all", "Any date"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last year"]].map(([v, l]) => `<option value="${v}" ${f.per === v ? "selected" : ""}>${l}</option>`).join("")}</select>
+     <select id="f-ev" aria-label="Evidence level"><option value="">All evidence levels</option><option value="s" ${f.ev === "s" ? "selected" : ""}>&#9733; Strongest designs only (SR, MA, RCT)</option><option value="sg" ${f.ev === "sg" ? "selected" : ""}>Strongest + guidelines</option><option value="m" ${f.ev === "m" ? "selected" : ""}>Trials and observational</option></select>
+     <select id="f-sort" aria-label="Sort"><option value="new">Newest first</option><option value="ev" ${f.sort === "ev" ? "selected" : ""}>Strongest evidence first</option></select>
      <select id="f-st" aria-label="Study type"><option value="">All study types</option>${types.map(t => `<option ${f.st === t ? "selected" : ""}>${esc(t)}</option>`).join("")}</select>
      <button id="f-reset">Reset</button><span class="muted small" id="f-count"></span>
    </div><div id="list"></div><p><button id="more" hidden>Show more</button></p>`, "home");
@@ -198,7 +209,9 @@ function specPage(id, params) {
     if (f.oa) l = l.filter(e => e.oa);
     if (f.j) l = l.filter(e => e.k === f.j);
     if (f.st) l = l.filter(e => e.st === f.st);
+    if (f.ev) l = l.filter(e => f.ev === "sg" ? (e.ev === "s" || e.ev === "g") : e.ev === f.ev);
     if (f.per !== "all") { const cut = new Date(Date.now() - parseInt(f.per) * 864e5).toISOString().slice(0, 10); l = l.filter(e => e.d >= cut); }
+    if (f.sort === "ev") l = l.slice().sort((x, y) => (x.er || 99) - (y.er || 99) || (y.d > x.d ? 1 : -1));
     return l;
   };
   let shown = 0; const PAGE = 20; let cur = [];
@@ -214,7 +227,9 @@ function specPage(id, params) {
   $("#f-j").onchange = e => { f.j = e.target.value; render(true); };
   $("#f-per").onchange = e => { f.per = e.target.value; render(true); };
   $("#f-st").onchange = e => { f.st = e.target.value; render(true); };
-  $("#f-reset").onclick = () => { f.oa = false; f.j = ""; f.per = "all"; f.st = ""; $("#f-oa").checked = false; $("#f-j").value = ""; $("#f-per").value = "all"; $("#f-st").value = ""; render(true); };
+  $("#f-ev").onchange = e => { f.ev = e.target.value; render(true); };
+  $("#f-sort").onchange = e => { f.sort = e.target.value; render(true); };
+  $("#f-reset").onclick = () => { f.oa = false; f.j = ""; f.per = "all"; f.st = ""; f.ev = ""; f.sort = "new"; $("#f-ev").value = ""; $("#f-sort").value = "new"; $("#f-oa").checked = false; $("#f-j").value = ""; $("#f-per").value = "all"; $("#f-st").value = ""; render(true); };
   $("#more").onclick = () => render(false);
   $("#follow").onclick = e => { let fl = follows() || []; if (fl.includes(id)) fl = fl.filter(x => x !== id); else fl.push(id); LS.set("follow", fl); if (window.SFAcct) SFAcct.setFollows(fl); newCount(); const on = fl.includes(id); e.target.classList.toggle("on", on); e.target.textContent = on ? "Following" : "Follow on home page"; toast(on ? "You will see " + sp.short + " on the home page" : "Unfollowed"); };
   bindCards($("#main")); render(true);
@@ -229,7 +244,7 @@ async function journalPage(key, params) {
    <p class="lead">The latest ${j.articles.length} papers${j.topic ? " on this specialty's topics" : ""}, newest first.</p>
    <div class="row"><a class="btn" target="_blank" rel="noopener" href="${pubmedJournalUrl(j.pubmed)}">All papers on PubMed</a>
    <span class="muted small">Updated ${esc(fupdated(j.updated))}</span></div>
-   <div id="list">${j.articles.map(a => cardHTML({ p: a.pmid, k: key, t: a.title, j: a.journal_abbr, d: a.date, a: a.authors, oa: a.oa, st: a.study_type, retracted: a.retracted })).join("")}</div>`, "home");
+   <div id="list">${j.articles.map(a => cardHTML({ p: a.pmid, k: key, t: a.title, j: a.journal_abbr, d: a.date, a: a.authors, oa: a.oa, st: a.study_type, ev: a.ev, retracted: a.retracted })).join("")}</div>`, "home");
   bindCards($("#list"));
 }
 
@@ -246,6 +261,7 @@ async function articlePage(key, pmid) {
    <h1>${esc(a.title)}</h1>
    <div class="meta">${esc(a.authors.slice(0, 12).join(", "))}${a.author_count > 12 ? ", et al." : ""}</div>
    <div class="tags">${tagsHTML(a)}${a.license ? `<span class="tag oa">${esc(a.license.toUpperCase())}</span>` : ""}</div>
+   ${(a.types || []).length ? `<p class="muted small">PubMed publication types: ${esc(a.types.join(", "))}. The evidence label above comes from these.</p>` : ""}
    ${a.retracted ? '<div class="box warn"><b>This record is marked as retracted or has a retraction notice in PubMed.</b> Do not rely on it.</div>' : ""}
    <h2>Abstract</h2>${absHTML(a)}
    <div class="actions" id="aa">
@@ -406,7 +422,7 @@ async function comparePage() {
     ["Paper", a => `<a href="#/a/${esc(items.find(i => i.pmid === a.pmid).key)}/${a.pmid}">${esc(a.title)}</a>`],
     ["Journal", a => esc(a.journal)],
     ["Date", a => fdate(a.date)],
-    ["Study type (PubMed)", a => esc(a.study_type)],
+    ["Evidence label (PubMed)", a => esc(a.study_type) + (a.ev === "s" ? " \u2605" : "")],
     ["Design (from abstract)", a => esc(designOf(a))],
     ["Sample size", a => esc(sampleSize(a))],
     ["Access", a => a.fulltext_ok ? "Open licence (" + esc(a.license.toUpperCase()) + "), full text on this site" : a.oa ? "Free to read, no open licence" : "Subscription"],
@@ -531,6 +547,7 @@ function searchPage(params) {
   const q = (params.get("q") || "").trim();
   view(`<h1>Search</h1><form id="sf" class="row"><input type="text" id="sq" value="${esc(q)}" placeholder="Title, journal, author or topic" style="flex:1;min-width:220px"><button class="pri" type="submit">Search</button></form>
    <div class="filters"><label class="chk"><input type="checkbox" id="s-oa"> Open access only</label>
+   <select id="s-ev" aria-label="Evidence level"><option value="">All evidence levels</option><option value="s">&#9733; Strongest designs only</option><option value="sg">Strongest + guidelines</option><option value="m">Trials and observational</option></select>
    <select id="s-spec"><option value="">All specialties</option>${S.index.specialties.map(s => `<option value="${s.id}">${esc(s.short)}</option>`).join("")}</select>
    <span class="muted small" id="s-count"></span></div><div id="res"></div><p><button id="s-more" hidden>Show more</button></p>
    <p class="muted small">Search covers titles, authors, journals and subject headings of all papers on this site. Abstract text is not searched.</p>`, "search");
@@ -538,6 +555,7 @@ function searchPage(params) {
     const toks = $("#sq").value.toLowerCase().split(/\s+/).filter(Boolean);
     let l = S.search.filter(e => { const hay = (e.t + " " + e.j + " " + e.a.join(" ") + " " + e.m.join(" ") + " " + e.st).toLowerCase(); return toks.every(t => hay.includes(t)); });
     if ($("#s-oa").checked) l = l.filter(e => e.oa);
+    { const v = $("#s-ev").value; if (v) l = l.filter(e => v === "sg" ? (e.ev === "s" || e.ev === "g") : e.ev === v); }
     if ($("#s-spec").value) l = l.filter(e => e.s.includes($("#s-spec").value));
     let n = 0; const P = 20; $("#res").innerHTML = "";
     const more = () => { const nx = l.slice(n, n + P); n += nx.length; $("#res").insertAdjacentHTML("beforeend", nx.map(cardHTML).join("")); $("#s-more").hidden = n >= l.length; };
@@ -545,7 +563,7 @@ function searchPage(params) {
     if (!l.length) $("#res").innerHTML = '<p class="muted pad">No matches. Try fewer words.</p>';
   };
   $("#sf").onsubmit = e => { e.preventDefault(); history.replaceState(null, "", "#/search?q=" + encodeURIComponent($("#sq").value)); run(); };
-  $("#s-oa").onchange = run; $("#s-spec").onchange = run;
+  $("#s-oa").onchange = run; $("#s-ev").onchange = run; $("#s-spec").onchange = run;
   bindCards($("#main")); run();
 }
 
@@ -580,7 +598,7 @@ function notFound() { view('<h1>Page not found</h1><p><a href="#/">Go home</a></
 /* ---------- accounts and notifications ---------- */
 async function startAccounts() {
   try {
-    await import("./account.js?v=4");
+    await import("./account.js?v=5");
     SFAcct.isRead = pm => { const r = SFAcct.readingList().find(x => x.pmid === String(pm)); return !!r && r.status === "read"; };
     SFAcct.on(() => { newCount(); if (/^#\/account/.test(location.hash)) accountPage(); });
     $$("#nav-acct, .acct-m").forEach(x => x.hidden = false);
@@ -656,6 +674,37 @@ async function accountPage() {
   $("#a-del").onclick = async () => { if (!confirm("Delete your account and all its data?")) return; try { await SFAcct.del(); toast("Account deleted"); location.hash = "#/"; } catch (e) { toast("Please sign in again, then retry (security requirement)."); } };
 }
 
+/* ---------- weekly top 5 ---------- */
+async function weeklyPage(params) {
+  let wi; try { wi = await getJSON("data/weekly/index.json"); } catch (e) { return view('<h1>Weekly top 5</h1><p class="muted">The first weekly list has not been published yet. It is built automatically once a week.</p>', "weekly"); }
+  const ids = Object.keys(wi.specialties);
+  const sid = ids.includes(params.get("s")) ? params.get("s") : ((follows() || []).find(x => ids.includes(x)) || ids[0]);
+  const info = wi.specialties[sid], week = info.weeks.includes(params.get("w")) ? params.get("w") : info.week;
+  const doc = await getJSON(`data/weekly/${sid}/${week}.json`);
+  const base = `data/weekly/${sid}/${week}`;
+  view(`<h1>Weekly top 5</h1><p class="lead">The five strongest new papers in your specialty, for study or journal club. Built automatically every week.</p>
+  <div class="chips">${ids.map(i => `<a class="chip ${i === sid ? "on" : ""}" href="#/weekly?s=${i}">${esc(wi.specialties[i].name)}</a>`).join("")}</div>
+  <h2>${esc(doc.name)} · week ${esc(doc.week.slice(-2))} <span class="muted small">(${esc(doc.range)})</span></h2>
+  <div class="actions"><a class="btn pri" id="w-pdf" href="${base}.pdf" download="SurgiFeed-top5-${esc(sid)}-${esc(week)}.pdf">Download PDF</a><button id="w-ppt">Download slides (.pptx)</button>
+  ${info.weeks.length > 1 ? `<select id="w-week" aria-label="Past weeks">${info.weeks.slice().reverse().map(w => `<option value="${w}" ${w === week ? "selected" : ""}>${w === info.week ? "This week (" + w + ")" : w}</option>`).join("")}</select>` : ""}</div>
+  <p class="muted small">How these were picked: papers of the last ${doc.window_days} days (${doc.candidates} in this specialty), ranked by study design as tagged by PubMed (meta-analysis, systematic review, RCT, guideline, trial, observational...), then open access, then newest. A strong design does not guarantee a good study. Appraise before you apply.</p>
+  <div id="wk">${doc.papers.map((p, i) => `<article class="card"><div class="meta">${i + 1} · ${esc(p.journal)} · ${fdate(p.date)}</div>
+   <h3><a href="#/a/${esc(p.key)}/${p.pmid}">${esc(p.title)}</a></h3><div class="meta">${esc(authorsShort(p.authors))}</div>
+   <div class="tags">${evTag({ st: p.study_type, ev: p.ev })}${p.oa ? '<span class="tag oa">Open access</span>' : '<span class="tag">Abstract only</span>'}</div>
+   ${p.results ? `<p class="small"><b>Results (abstract):</b> ${esc(p.results)}</p>` : ""}${p.conclusion ? `<p class="small"><b>Conclusion (abstract):</b> ${esc(p.conclusion)}</p>` : ""}
+   <details><summary class="small">Journal club questions</summary><ul class="small">${p.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ul></details>
+   <div class="actions"><a class="btn" href="#/a/${esc(p.key)}/${p.pmid}">Open</a><a class="btn" target="_blank" rel="noopener" href="${esc(p.url)}">PubMed</a></div></article>`).join("")}</div>`, "weekly");
+  if ($("#w-week")) $("#w-week").onchange = e => { location.hash = `#/weekly?s=${sid}&w=${e.target.value}`; };
+  $("#w-ppt").onclick = async () => {
+    try {
+      toast("Building slides…");
+      const arts = (await Promise.all(doc.papers.map(p => getArticle(p.key, p.pmid)))).filter(Boolean);
+      const slides = buildOutline(arts, "evidence", "standard", `Weekly top 5: ${doc.name}, week ${doc.week.slice(-2)}`);
+      const name = await makePptx(slides, arts, ""); toast("Downloaded " + name);
+    } catch (e) { toast("Could not build the slides: " + e.message); console.error(e); }
+  };
+}
+
 /* ---------- router ---------- */
 async function route() {
   const h = location.hash.replace(/^#/, "") || "/";
@@ -670,6 +719,7 @@ async function route() {
     else if (p[0] === "compare") await comparePage();
     else if (p[0] === "slides") await slidesPage();
     else if (p[0] === "library") await libraryPage();
+    else if (p[0] === "weekly") await weeklyPage(params);
     else if (p[0] === "account") await accountPage();
     else if (p[0] === "about") aboutPage();
     else notFound();

@@ -1,0 +1,146 @@
+{
+ "specialty": "egs",
+ "name": "Emergency general surgery & trauma",
+ "week": "2026-W49",
+ "range": "30 Nov to 6 Dec 2026",
+ "generated": "2026-11-30T21:16:05Z",
+ "candidates": 21,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43097385",
+   "key": "bjs-open-63cf17",
+   "title": "Effect of hyperthermic intraperitoneal chemotherapy on the risk of anastomotic leakage: meta-analysis.",
+   "authors": [
+    "Lu YN",
+    "Xie D",
+    "Lai YT",
+    "Xing YC",
+    "Lan J",
+    "Ye YF"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag161",
+   "results": "Fifteen studies (11 RCTs, four observational studies) comprising 1906 patients were included. 1%) in the CRS-HIPEC group and in 43 of 970 patients (4.4%) in the CRS-alone group. i.",
+   "conclusion": "The addition of HIPEC to CRS does not increase the risk of AL in patients who undergo CRS with intestinal anastomoses for peritoneal metastases.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097385/"
+  },
+  {
+   "pmid": "43050347",
+   "key": "bjs-open-7cd837",
+   "title": "Initial management of oesophageal perforation: recommendations based on a systematic review and two-stage consensus method.",
+   "authors": [
+    "Das S",
+    "Slim N",
+    "Tincknell L",
+    "Moorthy K",
+    "Welch N",
+    "Underwood T"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag184",
+   "results": "Forty-nine studies met the inclusion criteria, and the quality of evidence was low. Consensus was achieved among experts on the need to perform a computed tomography scan with oral +/- intravenous contrast, keeping the patient nil by mouth, initiating intravenous fluids, proton pump inhibitors, antibiotics, antifungal therapy, and insertion of a chest drain if suspecting oesophageal perforation with concurrent hydro/pneumothorax.",
+   "conclusion": "The new guidelines give a framework for referring centres regarding the initial investigation and management strategies of suspected oesophageal perforations before referral. Future studies are needed to validate these guidelines and further improve outcomes.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43050347/"
+  },
+  {
+   "pmid": "43076449",
+   "key": "bjs-open-63cf17",
+   "title": "Evidence-based management of diverticulitis: systematic review of international guidelines.",
+   "authors": [
+    "Seiffer S",
+    "Stilkerich A",
+    "Spagnolo A",
+    "Unruh J",
+    "Meyer HJ",
+    "Rademacher S"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag201",
+   "results": "Of 148 records identified, 146 were screened and 142 were excluded; four guidelines met the eligibility criteria, namely those of the German Society of Gastroenterology, Digestive and Metabolic Diseases/German Society of General and Visceral Surgery (Germany, 2021), the European Society of Coloproctology (Europe, 2020), American Society of Colon and Rectal Surgeons (USA, 2020), and the World Society of Emergency Surgery (international, 2020). All four reached consensus on fundamental principles, including selective antibiotic omission in uncomplicated diverticulitis, size-based abscess management, and individualized indications for elective surgery.",
+   "conclusion": "Clinically relevant discrepancies persist where prospective evidence is most sparse. Heterogeneous evidence, grading, and classification systems limit cross-guideline comparison.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43076449/"
+  },
+  {
+   "pmid": "43076448",
+   "key": "bjs-open-b707d2",
+   "title": "Robot-assisted versus video-assisted thoracoscopic thymectomy for early-stage thymic epithelial tumours: multicentre randomized clinical trial.",
+   "authors": [
+    "Wang S",
+    "Zhu J",
+    "Yue W",
+    "Qi Y",
+    "Sun Z",
+    "Wu B"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag133",
+   "results": "Among 122 patients randomized (61 to RATT, 61 to VATT), all 122 were included in the intention-to-treat analysis. For the primary outcome, median postoperative drainage was significantly lower following RATT versus VATT (170 versus 266 ml, median difference -100 ml, 95% confidence interval -150 to -50; P < 0.001).",
+   "conclusion": "RATT significantly reduces tissue trauma-evidenced by decreased thoracic drainage-and improves lymph node retrieval for early-stage thymic epithelial tumours. Registration number: NCT06654830 (http://www.clinicaltrials.gov).",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43076448/"
+  },
+  {
+   "pmid": "43008639",
+   "key": "injury",
+   "title": "Does the number of debridement procedures impact risk of infection in open fractures?",
+   "authors": [
+    "Bateman LM",
+    "Fisher LA",
+    "Diaz-Coto S",
+    "O'Hara NN",
+    "Bzovsky S",
+    "Zura RD"
+   ],
+   "journal": "Injury",
+   "date": "2026-11-06",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1016/j.injury.2026.113890",
+   "results": "6]) were included in this analysis. 2199 patients were included in the non/minimal contamination group, 970 in the surface contamination group, and 333 in the embedded contamination group.",
+   "conclusion": "The results of this study indicate that increased number of debridement procedures was not associated with lower infectious rates. Patients with the highest degree of contamination demonstrated significantly increased risk of developing an infection with each additional debridement.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43008639/"
+  }
+ ]
+}

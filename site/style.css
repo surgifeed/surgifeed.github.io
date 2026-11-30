@@ -100,3 +100,7 @@ table.cmp th{background:#f1eee7;color:var(--navy);font-weight:600;width:130px}
 .bbadge[hidden],.bpanel[hidden]{display:none}
 .bbadge{box-sizing:border-box;min-width:20px;height:20px;padding:0 4px;top:-5px;right:-5px;line-height:1;font-size:11px}
 .bpanel .bf{position:sticky;bottom:0;background:var(--card)}
+.tag.ev-s{background:#14274a;color:#fff;font-weight:600}.tag.ev-g{background:#2a7f8e;color:#fff}.tag.ev-m{background:#e3eef0;color:#14274a}.tag.ev-l{background:#eee9df;color:#5f6b7d}.tag.ev-u{background:transparent;color:#8a93a3;border:1px dashed #cfd3da}
+.evleg .tag{margin-right:4px}
+.wkbanner{display:flex;flex-direction:column;gap:2px;margin:18px 0 4px;padding:14px 18px;border-radius:12px;background:var(--navy);color:#fff}.wkbanner:hover{text-decoration:none;filter:brightness(1.1)}.wkbanner b{font-family:var(--serif);font-size:19px}.wkbanner span{font-size:14px;opacity:.85}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}

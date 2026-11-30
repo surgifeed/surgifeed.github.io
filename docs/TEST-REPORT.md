@@ -9,3 +9,6 @@ Not verified: phone PWA install on a real device; AI summaries (off by design).
 `tests/rules_test.py` (Firestore rules, live): all passed. Another user and anonymous requests get 403 on reading or writing someone's profile, user list is denied, owner access works.
 `tests/e2e.py`: 72 passed, 0 failed.
 Not tested: real Google popup and real email-link delivery (need a person's inbox). Email digest is switched off by decision; `scripts/digest.py --dry-run` was run against the live user list.
+
+## Evidence labels and weekly top 5 (30 Nov 2026)
+`tests/evidence_weekly_test.py`: rule tests (RCT, meta-analysis beats review, multicentre/comparative alone give no design, case report/editorial limited, trial phases, guideline); all 1240 stored labels equal the rule applied to PubMed's own publication types (0 mismatches); weekly list for all 5 specialties (5 papers each, in specialty, strongest design first, no editorials, real PDF); in the browser: labels on cards, star on strongest, "strongest only" filter, "strongest first" sort, search filter, article page shows the PubMed types, weekly page, PDF download, slides (.pptx) download, specialty tabs, no JS errors.

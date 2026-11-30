@@ -37,12 +37,19 @@ jobs:
           SENDER_EMAIL: ${{ vars.SENDER_EMAIL }}
         run: |
           if [ -n "$BREVO_API_KEY" ] && [ -n "$FIREBASE_BOT_PASSWORD" ] && [ -n "$SENDER_EMAIL" ]; then python3 scripts/digest.py --prev /tmp/prev-search.json; else echo "digest not configured; skipped"; fi
+      - name: Weekly top 5 (builds once per week, per specialty)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: |
+          pip install -q fpdf2
+          python3 scripts/weekly.py
       - name: Save new data
         if: github.event_name != 'push'
         run: |
           git config user.name "surgifeed-bot"
           git config user.email "surgifeed-bot@users.noreply.github.com"
           git add site/data
+          git add -f site/data/weekly
           git diff --cached --quiet || git commit -m "Daily data update"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break || sleep 5; done
       - uses: actions/configure-pages@v5

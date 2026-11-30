@@ -1,5 +1,5 @@
 /* Service worker: makes the site installable and readable offline. Bump VERSION to force a refresh of the app files. */
-const VERSION = "v4";
+const VERSION = "v5";
 const SHELL = ["./", "index.html", "style.css", "app.js", "account.js", "vendor/pptxgen.bundle.js", "manifest.webmanifest", "icons/icon.svg", "config/site.json", "config/specialties.json"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

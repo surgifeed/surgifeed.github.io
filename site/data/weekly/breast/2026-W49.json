@@ -1,0 +1,146 @@
+{
+ "specialty": "breast",
+ "name": "Breast surgery",
+ "week": "2026-W49",
+ "range": "30 Nov to 6 Dec 2026",
+ "generated": "2026-11-30T21:16:05Z",
+ "candidates": 11,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43003957",
+   "key": "breast-cancer-res-treat",
+   "title": "Pertuzumab in HER2-positive breast cancer: a systematic review and meta-analysis of randomized controlled trials.",
+   "authors": [
+    "Aboushawareb H",
+    "Mohamed AW",
+    "Alghzawi HM",
+    "Helbawy AE",
+    "Tarig A",
+    "Zatari H"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-09",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08116-y",
+   "results": "This study included 8 RCTs with 8367 patients. Pertuzumab-based regimens were associated with improved overall survival.",
+   "conclusion": "Pertuzumab-based dual HER2 blockade is associated with significant improvements in overall survival and progression-free survival in patients with metastatic HER2-positive breast cancer. Importantly, these survival benefits are not accompanied by a significant increase in overall or severe adverse events, supporting its favorable efficacy-safety profile across clinical settings.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43003957/"
+  },
+  {
+   "pmid": "43097223",
+   "key": "breast-cancer-res-treat",
+   "title": "Long-term oncological outcomes, late side effects, and cosmesis of partial-breast versus whole-breast irradiation for early-stage breast cancer: a systematic review and meta-analysis of randomised controlled trials.",
+   "authors": [
+    "Zhang B",
+    "Kagan S",
+    "Caini S",
+    "Kaidar-Person O",
+    "Choi JI",
+    "Corbin KS"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-26",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1007/s10549-026-08136-8",
+   "results": "Twelve trials including 15,670 women were included. PBI was associated with higher IBTR overall (HR 1.61, 95% confidence interval [CI] 1.08-2.41; p = 0.02; I2 = 71%).",
+   "conclusion": "PBI should not be considered a single treatment approach. Long-term oncological and cosmetic outcomes vary across PBI techniques and fractionation schedules, highlighting the importance of technique-specific evidence.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097223/"
+  },
+  {
+   "pmid": "43033282",
+   "key": "breast-cancer-res-treat",
+   "title": "Survival benefit of adding carboplatin to standard anthracycline-taxane chemotherapy in triple-negative breast cancer: an updated systematic review and meta-analysis.",
+   "authors": [
+    "Wu Y",
+    "Kong L",
+    "Oghenefejiro EE",
+    "Cao X",
+    "Wang D",
+    "Tao C"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-14",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1007/s10549-026-08099-w",
+   "results": "Seven randomized contrasts (2,627 randomized participants) contributed disease-control evidence. 6%) and increased pCR rates (OR 2.038, 95% CI 1.653-2.512; p < 0.001; I2 = 29.9%).",
+   "conclusion": "Carboplatin addition significantly improves pCR and trial-defined disease control in TNBC when evaluated in otherwise substantially comparable randomized chemotherapy contrasts. However, the strict evidence did not establish an OS benefit.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43033282/"
+  },
+  {
+   "pmid": "43014094",
+   "key": "breast",
+   "title": "Impact of multidisciplinary tumor meetings on clinical outcomes, treatment concordance, and guideline adherence in breast cancer: a systematic review with emphasis on older patients.",
+   "authors": [
+    "Brülhart A",
+    "Geissler F",
+    "Zwimpfer TA",
+    "Heidinger M",
+    "Kappos EA",
+    "Kurzeder C"
+   ],
+   "journal": "Breast",
+   "date": "2026-11-07",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1016/j.breast.2026.104954",
+   "results": "Of 474 identified studies, 45 (n = 62,134 BC patients) met the inclusion criteria. Eighteen studies (40%) reported age-specific outcomes for older patients, while 27 (60%) did not.",
+   "conclusion": "Evidence supporting the effectiveness of MDTMs in older patients with BC remains limited, reflecting their underrepresentation in clinical studies and the infrequent integration of GA.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43014094/"
+  },
+  {
+   "pmid": "42980875",
+   "key": "breast-cancer-res-treat",
+   "title": "Effects of digital stress-management interventions in breast cancer patients 18 months after intervention access.",
+   "authors": [
+    "Svendsen K",
+    "Nes LS",
+    "Leithe S",
+    "Meland A",
+    "Gjelsvik YM",
+    "Børøsund E"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-04",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08117-x",
+   "results": "At 18 months, all three groups showed stable trends over time, with no significant difference between either intervention group and controls. A larger stress reduction was observed among younger participants (≤50 years) in both CBI and MBI compared to controls.",
+   "conclusion": "Neither CBI nor MBI showed statistically significant improvements at 18 months compared to controls. The results however suggest that long-term access to stress management interventions may help young women with breast cancer and those with high initial stress to reduce their stress levels.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42980875/"
+  }
+ ]
+}

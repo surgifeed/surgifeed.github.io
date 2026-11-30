@@ -1,0 +1,143 @@
+{
+ "specialty": "colorectal",
+ "name": "Colorectal surgery",
+ "week": "2026-W49",
+ "range": "30 Nov to 6 Dec 2026",
+ "generated": "2026-11-30T21:16:05Z",
+ "candidates": 22,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43055788",
+   "key": "int-j-colorectal-dis",
+   "title": "\"Let them do it\": surgeon proficiency level and outcomes after ostomy reversal: a single-center retrospective study and meta-analysis.",
+   "authors": [
+    "Vaghiri S",
+    "Sultani AB",
+    "Uerlichs HR",
+    "Pandkhahi A",
+    "Elmaghraby E",
+    "Abdelsamad A"
+   ],
+   "journal": "Int J Colorectal Dis",
+   "date": "2026-11-19",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s00384-026-05264-x",
+   "results": "In the single-center cohort, postoperative outcomes after ostomy reversal were largely comparable between residents and consultants. Residents more frequently performed direct stoma closure and had shorter operative times, and their patients were discharged sooner.",
+   "conclusion": "Resident-performed ostomy reversal appears safe and feasible when conducted within a structured and supervised training environment. Findings from both the single-center analysis and the meta-analysis support integrating stoma reversal procedures into surgical residency training.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43055788/"
+  },
+  {
+   "pmid": "43035539",
+   "key": "tech-coloproctol",
+   "title": "Quadratus lumborum versus transversus abdominis plane block for postoperative analgesia in laparoscopic colorectal surgery: a systematic review and meta-analysis of randomized controlled trials.",
+   "authors": [
+    "Moqbel I",
+    "Elshabrawi MN",
+    "Tawadros MM",
+    "Abdelmeguid AI",
+    "Shereer FT",
+    "Ei Hilali A"
+   ],
+   "journal": "Tech Coloproctol",
+   "date": "2026-11-15",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10151-026-03405-6",
+   "results": "Four RCTs (n = 419) met the inclusion criteria. 29]. Operative time numerically favored the QL block, but the pooled difference was not statistically significant.",
+   "conclusion": "In laparoscopic colorectal surgery, the QL block shows better opioid-sparing effects and lower pain scores at rest and during movement than the TAP block. Operative time numerically favored the QL block but did not differ significantly between groups.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43035539/"
+  },
+  {
+   "pmid": "42980208",
+   "key": "bjs-open-63cf17",
+   "title": "Colonoscopy surveillance after colorectal cancer surgery: meta-analysis.",
+   "authors": [
+    "Panula J",
+    "Hokkanen KE",
+    "Seppälä TT"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag117",
+   "results": "Of 4381 records, five trials with 2337 patients were included. Four trials enrolled patients between 1983 and 1994, predating subsequent advances in CRC treatment.",
+   "conclusion": "Current evidence from randomized trials does not clearly demonstrate that postoperative colonoscopy surveillance improves survival, although interpretation is limited by the age of the trials and confounding from concurrent surveillance modalities. Contemporary randomized trials are required to better define the independent contribution of colonoscopy within modern multimodal surveillance pathways.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42980208/"
+  },
+  {
+   "pmid": "43097385",
+   "key": "bjs-open-63cf17",
+   "title": "Effect of hyperthermic intraperitoneal chemotherapy on the risk of anastomotic leakage: meta-analysis.",
+   "authors": [
+    "Lu YN",
+    "Xie D",
+    "Lai YT",
+    "Xing YC",
+    "Lan J",
+    "Ye YF"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag161",
+   "results": "Fifteen studies (11 RCTs, four observational studies) comprising 1906 patients were included. 1%) in the CRS-HIPEC group and in 43 of 970 patients (4.4%) in the CRS-alone group. i.",
+   "conclusion": "The addition of HIPEC to CRS does not increase the risk of AL in patients who undergo CRS with intestinal anastomoses for peritoneal metastases.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097385/"
+  },
+  {
+   "pmid": "43097386",
+   "key": "bjs-open-63cf17",
+   "title": "Neoadjuvant immunotherapy plus chemoradiotherapy versus chemoradiotherapy alone for locally advanced rectal cancer: meta-analysis.",
+   "authors": [
+    "Lei X",
+    "Zhang Y",
+    "Wang L",
+    "Xie X",
+    "Yan M",
+    "Li Y"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag170",
+   "results": "Seven RCTs including 1117 patients were identified. Five trials did not restrict enrolment based on mismatch repair or microsatellite instability status, whereas two trials exclusively enrolled patients with mismatch repair-proficient/microsatellite-stable tumours. i. i.",
+   "conclusion": "The addition of immunotherapy to neoadjuvant therapy for LARC markedly improves pathological response but increases high-grade toxicity and surgical morbidity. Although inCRT is a potent intensification strategy, stringent patient selection and regimen optimization are required before widespread adoption.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097386/"
+  }
+ ]
+}

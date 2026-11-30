@@ -1,0 +1,142 @@
+{
+ "specialty": "upper-gi",
+ "name": "Upper GI & bariatric",
+ "week": "2026-W49",
+ "range": "30 Nov to 6 Dec 2026",
+ "generated": "2026-11-30T21:16:05Z",
+ "candidates": 11,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43050347",
+   "key": "bjs-open-7cd837",
+   "title": "Initial management of oesophageal perforation: recommendations based on a systematic review and two-stage consensus method.",
+   "authors": [
+    "Das S",
+    "Slim N",
+    "Tincknell L",
+    "Moorthy K",
+    "Welch N",
+    "Underwood T"
+   ],
+   "journal": "BJS Open",
+   "date": "2026-11-03",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjsopen/zrag184",
+   "results": "Forty-nine studies met the inclusion criteria, and the quality of evidence was low. Consensus was achieved among experts on the need to perform a computed tomography scan with oral +/- intravenous contrast, keeping the patient nil by mouth, initiating intravenous fluids, proton pump inhibitors, antibiotics, antifungal therapy, and insertion of a chest drain if suspecting oesophageal perforation with concurrent hydro/pneumothorax.",
+   "conclusion": "The new guidelines give a framework for referring centres regarding the initial investigation and management strategies of suspected oesophageal perforations before referral. Future studies are needed to validate these guidelines and further improve outcomes.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43050347/"
+  },
+  {
+   "pmid": "42974869",
+   "key": "dis-esophagus",
+   "title": "Leptomeningeal carcinomatosis arising from esophageal cancer: a systematic review of the literature.",
+   "authors": [
+    "Mylonakis A",
+    "Stylios D",
+    "Tsilimigras D",
+    "Charalampopoulos G",
+    "Kotsantis I",
+    "Liontos M"
+   ],
+   "journal": "Dis Esophagus",
+   "date": "2026-11-02",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/dote/doag126",
+   "results": "",
+   "conclusion": "LMC from esophageal cancer is rare and clinically aggressive, characterized by heterogeneous presentation, frequent diagnostic delay, and poor prognosis. Early recognition and palliative care are essential, while rare long-term survivors suggest selected patients may benefit from individualized CNS-directed treatment.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42974869/"
+  },
+  {
+   "pmid": "43104197",
+   "key": "obes-surg",
+   "title": "Effects of Bariatric Surgery on Coronary Artery Disease in Patients with Obesity: A Systematic Review and Meta-Analysis.",
+   "authors": [
+    "Shokri A",
+    "Zafarghandi MR",
+    "Tavakoli N",
+    "Milanifard M",
+    "Sedighi M",
+    "Hashemloo A"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-11-27",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09062-w",
+   "results": "Eleven studies comprising 557,816 participants (59,331 bariatric surgery; 498,485 controls) were analyzed. Follow-up duration ranged from 6 months to 25 years.",
+   "conclusion": "Bariatric surgery establishes a significant reduction in CAD risk among patients with obesity, providing a high-level quantitative framework for cardiovascular risk modification. These findings transform current understanding of obesity management by demonstrating that surgical intervention not only improves metabolic status but also delivers durable cardiovascular protection, thereby enabling more precise risk stratification in high-risk populations.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43104197/"
+  },
+  {
+   "pmid": "43079093",
+   "key": "obes-surg",
+   "title": "Bone Health After Bariatric Surgery: An Umbrella Review of Systematic Reviews and Meta-Analyses.",
+   "authors": [
+    "Wang X",
+    "Deng J",
+    "Liu J",
+    "Liang E",
+    "Zhao B",
+    "Wang C"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-11-25",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09053-x",
+   "results": "",
+   "conclusion": "Secondary hyperparathyroidism and vitamin D disturbances were common (grade II). Biochemical monitoring should be part of postoperative care, drawing on current guidelines and on mainly observational findings from predominantly low-quality reviews; DXA should be individualized rather than applied to every patient.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079093/"
+  },
+  {
+   "pmid": "43073610",
+   "key": "obes-surg",
+   "title": "One Anastomosis Gastric Bypass (OAGB) vs Sleeve Gastrectomy (SG) in Patients with Obesity and BMI ≥ 50 kg/m²: A Systematic Review and Meta-Analysis.",
+   "authors": [
+    "Chouky Kamar M",
+    "Astudillo Coello PE"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-11-24",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09044-y",
+   "results": "Eleven studies encompassing a total of 2,539 patients were included in the final review. The pooled analysis demonstrated that OAGB yielded a statistically significant superior Total Weight Loss compared to SG (MD = 9.56; 95% CI [9.01, 10.11]; p < 0.00001).",
+   "conclusion": "In patients with obesity and BMI ≥ 50 kg/m², OAGB provides significantly greater total weight loss compared to SG. Both procedures demonstrate comparable safety profiles and similar effectiveness in the remission of major metabolic obesity-associated medical conditions.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43073610/"
+  }
+ ]
+}

@@ -18,5 +18,8 @@ Test: `pip install playwright && python3 -m playwright install chromium && pytho
 ## Accounts and notifications
 Optional sign-in (Google or email link) via Firebase. Saves followed specialties and reading list across devices. A number on the Account link shows new papers in followed specialties since the last visit (works for guests too). Email digest code is in `scripts/digest.py` and is off until configured (see docs/MOVE-TO-PAID-HOSTING.md). Tests: `tests/accounts_test.py <url>`, `tests/rules_test.py`.
 
+## Evidence labels and weekly top 5
+Every paper gets a label from PubMed's own publication types (`scripts/evidence.py`, applied by `pull.py`; `scripts/relabel.py` re-applies it offline). Strongest designs (systematic review, meta-analysis, RCT) are starred and filterable. `scripts/weekly.py` builds, once per ISO week, the top 5 per specialty as data + PDF (needs `pip install fpdf2`); the site makes slides from it in the browser. Test: `python3 tests/evidence_weekly_test.py <url>`.
+
 ## Licences and sources
 Abstracts and metadata: PubMed (NCBI E-utilities). Open access flags and licence: Europe PMC. Full text is shown on the site only for papers with a Creative Commons style licence, fetched from PubMed Central. Slides use pptxgenjs (MIT, vendored in `site/vendor`).

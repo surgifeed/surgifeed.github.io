@@ -69,18 +69,9 @@ def pubdate(art):
         if mm: return mk(mm.group(1), 1, 1)
     return ""
 
-TYPE_ORDER = [
-    ("Meta-Analysis", "Meta-analysis"), ("Systematic Review", "Systematic review"),
-    ("Randomized Controlled Trial", "RCT"), ("Practice Guideline", "Guideline"), ("Guideline", "Guideline"),
-    ("Clinical Trial", "Clinical trial"), ("Observational Study", "Observational"),
-    ("Multicenter Study", "Multicentre study"), ("Case Reports", "Case report"),
-    ("Review", "Review"), ("Editorial", "Editorial"), ("Letter", "Letter"), ("Comment", "Comment"),
-]
+from evidence import classify
 def study_type(ptypes):
-    s = set(ptypes)
-    for k, v in TYPE_ORDER:
-        if k in s: return v
-    return "Article"
+    return classify(ptypes)[0]
 
 def parse(root):
     out = {}
@@ -113,7 +104,7 @@ def parse(root):
             "journal": txt(j.find("Title")), "journal_abbr": j.findtext("ISOAbbreviation") or "",
             "volume": ji.findtext("Volume") or "", "issue": ji.findtext("Issue") or "",
             "pages": art.findtext("Pagination/MedlinePgn") or "",
-            "date": pubdate(pa), "doi": doi, "types": ptypes, "study_type": study_type(ptypes),
+            "date": pubdate(pa), "doi": doi, "types": ptypes, "study_type": study_type(ptypes), "ev": classify(ptypes)[1], "ev_rank": classify(ptypes)[2],
             "mesh": mesh[:12], "lang": art.findtext("Language") or "",
             "retracted": any("Retract" in t for t in ptypes) or mc.find("CommentsCorrectionsList/CommentsCorrections[@RefType='RetractionIn']") is not None,
             "copyright": txt(art.find("Abstract/CopyrightInformation")),
@@ -198,7 +189,7 @@ def main():
             for a in d["articles"]:
                 feed.setdefault(a["pmid"], (a, d["key"]))
                 e = search.setdefault(a["pmid"], {"p": a["pmid"], "t": a["title"], "j": a["journal_abbr"] or a["journal"], "d": a["date"],
-                      "a": a["authors"][:3], "k": d["key"], "s": [], "oa": int(a["oa"]), "st": a["study_type"], "m": a["mesh"][:6]})
+                      "a": a["authors"][:3], "k": d["key"], "s": [], "oa": int(a["oa"]), "st": a["study_type"], "ev": a.get("ev", "u"), "er": a.get("ev_rank", 99), "m": a["mesh"][:6]})
                 if s["id"] not in e["s"]: e["s"].append(s["id"])
         latest = sorted(feed.values(), key=lambda x: x[0]["date"], reverse=True)[:40]
         json.dump({"id": s["id"], "name": s["name"], "short": s.get("short", s["name"]), "description": s.get("description", ""),
