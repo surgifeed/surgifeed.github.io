@@ -580,7 +580,7 @@ function notFound() { view('<h1>Page not found</h1><p><a href="#/">Go home</a></
 /* ---------- accounts and notifications ---------- */
 async function startAccounts() {
   try {
-    await import("./account.js");
+    await import("./account.js?v=4");
     SFAcct.isRead = pm => { const r = SFAcct.readingList().find(x => x.pmid === String(pm)); return !!r && r.status === "read"; };
     SFAcct.on(() => { newCount(); if (/^#\/account/.test(location.hash)) accountPage(); });
     $$("#nav-acct, .acct-m").forEach(x => x.hidden = false);

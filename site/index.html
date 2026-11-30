@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,7 +28,7 @@
       <a href="#/about" data-nav="about">About</a>
       <a href="#/account" data-nav="account" id="nav-acct" hidden>Account <span class="badge" id="b-new" hidden></span></a>
     </nav>
-    <div class="bellwrap"><button class="bell" id="bell" type="button" aria-label="Notifications" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4z"/><path d="M10 21a2 2 0 004 0"/></svg><span class="bbadge" id="bell-n" hidden>0</span></button>
+    <div class="bellwrap"><button class="bell" id="bell" type="button" style="width:42px;height:42px;border-radius:50%" aria-label="Notifications" aria-haspopup="true" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4z"/><path d="M10 21a2 2 0 004 0"/></svg><span class="bbadge" id="bell-n" hidden>0</span></button>
     <div class="bpanel" id="bpanel" hidden role="dialog" aria-label="New papers"></div></div>
   </div>
 </header>
@@ -38,15 +38,15 @@
   <p class="muted small" id="foot-disc"></p>
 </footer>
 <nav class="bottom" aria-label="Main (mobile)">
-  <a href="#/" data-nav="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
-  <a href="#/search" data-nav="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>Search</a>
-  <a href="#/compare" data-nav="compare"><svg viewBox="0 0 24 24"><path d="M5 4h6v16H5zM13 4h6v16h-6z"/></svg>Compare</a>
-  <a href="#/slides" data-nav="slides"><svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg>Slides</a>
-  <a href="#/library" data-nav="library"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Library</a>
-  <a href="#/account" data-nav="account" class="acct-m" hidden><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg>Account</a>
+  <a href="#/" data-nav="home"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
+  <a href="#/search" data-nav="search"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></svg>Search</a>
+  <a href="#/compare" data-nav="compare"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 4h6v16H5zM13 4h6v16h-6z"/></svg>Compare</a>
+  <a href="#/slides" data-nav="slides"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg>Slides</a>
+  <a href="#/library" data-nav="library"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Library</a>
+  <a href="#/account" data-nav="account" class="acct-m" hidden><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg>Account</a>
 </nav>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="vendor/pptxgen.bundle.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
