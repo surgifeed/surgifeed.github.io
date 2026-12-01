@@ -1,7 +1,8 @@
 name: Daily update and deploy
 on:
   schedule:
-    - cron: "17 3 * * *"     # every day at 03:17 UTC (edit if you want another time)
+    - cron: "17 3 * * *"     # every day at 03:17 UTC = 5:17 AM Cairo
+    - cron: "17 5 * * *"     # fallback at 05:17 UTC = 7:17 AM Cairo, in case the first fire is missed
   workflow_dispatch: {}        # lets you press "Run workflow" by hand
   push:
     branches: [main]
