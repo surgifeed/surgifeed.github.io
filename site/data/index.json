@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:09:27Z",
+ "updated": "2026-12-01T05:10:59Z",
  "specialties": [
   {
    "id": "upper-gi",
@@ -23,7 +23,7 @@
    "short": "HPB",
    "description": "Hepato-pancreato-biliary surgery: liver, pancreas, bile ducts and transplant.",
    "journals": 13,
-   "papers": 260
+   "papers": 240
   },
   {
    "id": "breast",
@@ -42,5 +42,5 @@
    "papers": 280
   }
  ],
- "papers_total": 1139
+ "papers_total": 1119
 }
