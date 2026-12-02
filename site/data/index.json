@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:53:09Z",
+ "updated": "2026-12-02T07:32:44Z",
  "specialties": [
   {
    "id": "upper-gi",
@@ -7,7 +7,7 @@
    "short": "Upper GI",
    "description": "Oesophagus, stomach and bariatric surgery.",
    "journals": 11,
-   "papers": 200
+   "papers": 220
   },
   {
    "id": "colorectal",
