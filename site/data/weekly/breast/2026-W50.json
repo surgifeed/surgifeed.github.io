@@ -1,0 +1,146 @@
+{
+ "specialty": "breast",
+ "name": "Breast surgery",
+ "week": "2026-W50",
+ "range": "7 Dec to 13 Dec 2026",
+ "generated": "2026-12-07T04:38:00Z",
+ "candidates": 10,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43097238",
+   "key": "breast-cancer-res-treat",
+   "title": "Sleep disturbance, pain, anxiety, distress, fatigue, and functional impairment in patients with breast cancer.",
+   "authors": [
+    "Ruddy KJ",
+    "Grzegorczyk V",
+    "Pachman DR",
+    "Mitchell SA",
+    "Black DM",
+    "Smith AW"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-26",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08130-0",
+   "results": "A total of 9,209 patients with breast cancer completed an initial E2C2 survey between March 2019 and January 2023. The proportion with moderate or severe SPPADE symptoms was: 23% moderate and 10% severe for sleep disturbance; 17% moderate and 7% severe for pain; 19% moderate and 8% severe for anxiety; 16% moderate and 6% severe for emotional distress; 26% moderate and 12% severe for fatigue; and 21% moderate and 8% severe for impaired physical function.",
+   "conclusion": "SPPADE symptoms are common in patients with breast cancer, especially in those who are young, non-White, unmarried, unemployed, and more educated. Routine implementation of symptom surveillance and management of these modifiable symptoms is warranted in breast oncology.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097238/"
+  },
+  {
+   "pmid": "43037769",
+   "key": "breast-cancer-res-treat",
+   "title": "Fluzoparib combined with docetaxel followed by epirubicin and cyclophosphamide as neoadjuvant therapy in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer: a single-arm phase II study.",
+   "authors": [
+    "Wang Z",
+    "Yang L",
+    "Du P",
+    "Zhao G",
+    "Hou L",
+    "Qin Y"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-16",
+   "study_type": "Clinical trial",
+   "ev": "m",
+   "oa": false,
+   "doi": "10.1007/s10549-026-08126-w",
+   "results": "Twenty-eight patients were enrolled between March 2023 and October 2025. 5%) achieved total pCR (tpCR), and six patients (21.4%; 95% CI 8.3%-41.0%) achieved breast pCR (bpCR). 1%.",
+   "conclusion": "The addition of fluzoparib to standard neoadjuvant chemotherapy did not improve RCB 0/I rates in HRD-positive and/or gBRCA-mutated HR+/HER2- early breast cancer, although the regimen was well tolerated. Future studies should focus on gBRCA-mutated or higher-risk populations and explore optimized combination strategies, including anti-angiogenic agents.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43037769/"
+  },
+  {
+   "pmid": "43033306",
+   "key": "breast-cancer-res-treat",
+   "title": "Association between screen-detected health-related social needs and nonadherence to endocrine therapy in patients with nonmetastatic breast cancer: an observational study.",
+   "authors": [
+    "Liyanage-Don N",
+    "DeStephano D",
+    "Sathe C",
+    "Lee S",
+    "Beauchemin M",
+    "Accordino M"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-14",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08080-7",
+   "results": "We identified 960 eligible BC patients between January 2022 and October 2024 (median age 67 [IQR 58-75] years, 99% female, 12% Black, 41% Hispanic, 38% non-English speaking, 67% publicly insured, 63% stage 0-I BC, 18% tamoxifen use, 13% chemotherapy use, 80% prescribed ≥ 3 medications). Overall, 275 (29%) patients were nonadherent to ET; 15% reported food insecurity, 10% housing instability, and 6% transportation needs.",
+   "conclusion": "Housing instability and transportation needs were independently associated with higher odds of ET nonadherence in our sample. Screening for and addressing HRSN may represent an effective strategy for improving ET adherence and cancer-related outcomes.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43033306/"
+  },
+  {
+   "pmid": "43004043",
+   "key": "breast-cancer-res-treat",
+   "title": "Real-world patient experiences in HR+/HER2- metastatic breast cancer: a study of symptom and side effect reporting by patients and physicians.",
+   "authors": [
+    "Nsubayi CK",
+    "Vidal GA",
+    "Kurian AW",
+    "Rehnquist MK",
+    "Hogea C",
+    "Sjekloca N"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-09",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08129-7",
+   "results": "Overall, 298 physicians provided data on 1,642 patients, of which 321 patients self-reported data. 9%), and worry about future health (75.9%) were the most common patient-reported symptoms and side effects overall.",
+   "conclusion": "Patients with HR+/HER2- mBC experience substantial disease and treatment-mediated side effects, with low patient-physician concordance associated with worse HRQoL. These results underscore the value of capturing patient-reported experiences to better characterize symptom burden and quality of life.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43004043/"
+  },
+  {
+   "pmid": "43131916",
+   "key": "eur-j-surg-oncol",
+   "title": "Irreversible electroporation for hepatocellular carcinoma: A systematic review and meta-analysis.",
+   "authors": [
+    "Finch LM",
+    "Hajibandeh S",
+    "Chan AK",
+    "Jamdar S",
+    "Stathakis P",
+    "Jegatheeswaran S"
+   ],
+   "journal": "Eur J Surg Oncol",
+   "date": "2026-12-01",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.ejso.2026.113131",
+   "results": "Thirteen studies including 596 patients (664 tumours) were included. 6% (95% CI 0.0-1.2) 30-day mortality.",
+   "conclusion": "IRE may be safe and feasible in management of HCC. The results support the rationale for conducting future prospective studies.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131916/"
+  }
+ ]
+}

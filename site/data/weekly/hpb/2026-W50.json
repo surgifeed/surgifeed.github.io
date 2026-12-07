@@ -1,0 +1,144 @@
+{
+ "specialty": "hpb",
+ "name": "HPB surgery",
+ "week": "2026-W50",
+ "range": "7 Dec to 13 Dec 2026",
+ "generated": "2026-12-07T04:38:00Z",
+ "candidates": 7,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43037247",
+   "key": "j-hepatobiliary-pancreat-sci",
+   "title": "Current Status and Future Perspectives of Chemically Induced Liver Progenitor (CLiP) Research: Potential Applications in Liver Regenerative Medicine.",
+   "authors": [
+    "Eguchi S",
+    "Hamada T",
+    "Hara T",
+    "Miyamoto D",
+    "Maruya Y",
+    "Ochiya T"
+   ],
+   "journal": "J Hepatobiliary Pancreat Sci",
+   "date": "2026-11-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1002/jhbp.70208",
+   "results": "",
+   "conclusion": "This review summarizes the history of liver regeneration research, hepatocyte plasticity, methods for CLiP establishment, and the molecular basis underlying CLiP induction and differentiation. We also discuss applications in transplantation and biliary regeneration, as well as current challenges in safety and regulatory science.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43037247/"
+  },
+  {
+   "pmid": "43131886",
+   "key": "surgery-9c59dd",
+   "title": "Systematic review and meta-analysis of total pancreatectomy versus pancreatoduodenectomy in patients at high risk of postoperative pancreatic fistula.",
+   "authors": [
+    "Dermanis AA",
+    "Thompson D",
+    "Hajibandeh S",
+    "Hajibandeh S",
+    "Sutcliffe RP"
+   ],
+   "journal": "Surgery",
+   "date": "2026-11-13",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.surg.2026.110831",
+   "results": "Eight comparative studies reporting 1,162 patients were included, of whom 455 patients underwent total pancreatectomy and 707 patients underwent pancreatoduodenectomy. 0001), and collections (odds ratio, 0.37; P < .0001) compared with pancreatoduodenectomy.",
+   "conclusion": "Total pancreatectomy is associated with less major morbidity compared with pancreatoduodenectomy; however, length of stay and mortality remain unchanged. The certainty of evidence is poor, and limited data are available on long-term quality of life and metabolic outcomes.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131886/"
+  },
+  {
+   "pmid": "43131884",
+   "key": "surgery-9c59dd",
+   "title": "Economic consequences of implementing Enhanced Recovery after Surgery guidelines in adult surgical care: A systematic review and meta-analysis.",
+   "authors": [
+    "Fu R",
+    "Dun-Dery F",
+    "Rana B",
+    "Aryal S",
+    "Ibadin S",
+    "Ganshorn H"
+   ],
+   "journal": "Surgery",
+   "date": "2026-11-12",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.surg.2026.110837",
+   "results": "Sixty-eight studies including 18,850 patients (9,523 Enhanced Recovery After Surgery; 9,327 non-Enhanced Recovery After Surgery) across 15 countries and 12 surgical specialties were included. 7 (95% confidence interval, $1,076.9-$2,360.4).",
+   "conclusion": "Enhanced Recovery After Surgery implementation is highly likely to generate cost savings for health care systems, but evidence from the societal perspective remains scarce, and the economic benefits to society remain uncertain. Future research should capture costs borne by patients and caregivers, including out-of-pocket and indirect costs.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43131884/"
+  },
+  {
+   "pmid": "43143195",
+   "key": "ann-hepatol",
+   "title": "Low FIB-4 risk with elevated liver stiffness in MASLD: replicated estimates from two NHANES periods.",
+   "authors": [
+    "Liang H",
+    "Wu X",
+    "Huang S",
+    "Liu Y",
+    "Zheng F"
+   ],
+   "journal": "Ann Hepatol",
+   "date": "2026-12-05",
+   "study_type": "Case report",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.aohep.2026.102499",
+   "results": "Operational MASLD was identified in 2,785 and 1,757 adults. 3 million US adults. 0 kPa had low FIB-4. 8%.",
+   "conclusion": "Low FIB-4 and elevated LSM coexisted in both survey periods, particularly among adults with diabetes. These estimates define the population size and denominator-dependent magnitude of this classification pattern.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143195/"
+  },
+  {
+   "pmid": "43100239",
+   "key": "j-hepatobiliary-pancreat-sci",
+   "title": "Impact of Pylorus Preservation on Operative Outcomes After Pancreaticoduodenectomy: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "authors": [
+    "Rioux A",
+    "Tremblay J",
+    "Diorio C",
+    "Fradet V",
+    "Turcotte S",
+    "Brind'Amour A"
+   ],
+   "journal": "J Hepatobiliary Pancreat Sci",
+   "date": "2026-11-27",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1002/jhbp.70214",
+   "results": "A total of 13 RCTs (1048 patients) were included. There was no significant difference in clinically-significant DGE (4 trials, 497 patients, RR 1.26 [95% CI: 0.67 to 2.35], moderate certainty of evidence).",
+   "conclusion": "Pylorus preservation was not associated with a lower incidence of DGE after pancreaticoduodenectomy. However, some other outcomes were in favor of the pylorus-preserving approach.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43100239/"
+  }
+ ]
+}

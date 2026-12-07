@@ -1,0 +1,143 @@
+{
+ "specialty": "upper-gi",
+ "name": "Upper GI & bariatric",
+ "week": "2026-W50",
+ "range": "7 Dec to 13 Dec 2026",
+ "generated": "2026-12-07T04:37:59Z",
+ "candidates": 8,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43002377",
+   "key": "obes-surg",
+   "title": "From Glycemic Control to Obesity Management: A 20-year Systematic Evidence Map of GLP-1 Trials and Their Relevance to Metabolic and Bariatric Surgery.",
+   "authors": [
+    "Hany M",
+    "Altabbaa H",
+    "Al-Momani H",
+    "El Shamarka A",
+    "Bessa A",
+    "Hussein MA"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-11-09",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s11695-026-08980-z",
+   "results": "",
+   "conclusion": "Over two decades, GLP-1-based therapeutics have transitioned into a broad obesity and cardiometabolic trial ecosystem. These trends are increasingly relevant to bariatric surgeons, particularly in relation to preoperative optimization, postoperative adjunctive therapy, and recurrent weight gain after MBS, and highlight the need for more durable, comparative, and post-bariatric randomized trials.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43002377/"
+  },
+  {
+   "pmid": "43112243",
+   "key": "br-j-surg-7cd837",
+   "title": "Multicentre phase II study of neoadjuvant chemotherapy with fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable oesophageal squamous cell carcinoma.",
+   "authors": [
+    "Matsuda S",
+    "Yamamoto S",
+    "Fukuoka S",
+    "Tsushima T",
+    "Watanabe A",
+    "Kadowaki S"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "Clinical trial",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1093/bjs/znag149",
+   "results": "Of the 54 patients enrolled into the trial, 53 received the planned treatment and were included in this analysis. The pRR was 43% (23/53), meeting the primary end point; pCR (ypStage 0) was observed in 8% (4/53) of patients.",
+   "conclusion": "Neoadjuvant FLOT demonstrated promising efficacy with acceptable tolerability in resectable locally advanced ESCC. Longitudinal ctDNA assessment identifies patients at high risk of recurrence and may support postoperative risk stratification and biomarker-guided treatment strategies.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112243/"
+  },
+  {
+   "pmid": "43133072",
+   "key": "obes-surg",
+   "title": "Direct Mechanisms that Link Metabolic and Bariatric Surgery to Mental Health and Psychological Outcomes - A Scoping Review.",
+   "authors": [
+    "El Ansari W",
+    "El-Ansari K",
+    "Hany M"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-12-03",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09029-x",
+   "results": "",
+   "conclusion": "GLP-1 receptor agonist co-exposure is now common before and after MBS, yet mental health outcomes remain almost unstudied, beyond one cohort reporting reduced new-onset alcohol use disorder. Elevated post-MBS suicide and self-harm risk is among the best-replicated findings, yet the mechanisms that could explain it - altered alcohol handling, hypoglycemia, micronutrient deficiency, neuroendocrine shift - are rarely measured in affected patients.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133072/"
+  },
+  {
+   "pmid": "43120248",
+   "key": "obes-surg",
+   "title": "Obesity, Immunometabolism, and Cancer: The Role of Metabolic Surgery in Risk Reduction and Prevention: A Narrative Review.",
+   "authors": [
+    "Ozmen MM",
+    "Kocaturk B",
+    "Zucchini N",
+    "Koutentakis M",
+    "Macias CA",
+    "Goyal A"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-12-02",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09066-6",
+   "results": "",
+   "conclusion": "Without randomized evidence, consistency, temporality and biological plausibility support a probable, though unquantified, causal contribution. We propose a hypothesis-generating onco-metabolic framework that operates within existing MBS eligibility criteria and adds cancer-risk phenotyping to counseling, procedure selection and surveillance.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120248/"
+  },
+  {
+   "pmid": "43040169",
+   "key": "ann-surg-oncol-7cd837",
+   "title": "Comparison of Additional Surgical Resection Versus Surveillance Only in Patients with Early Esophageal Cancer After Non-curative Endoscopic Resection: A Meta-analysis.",
+   "authors": [
+    "Zhou Y",
+    "Qi B",
+    "Cao J",
+    "Cao X",
+    "Zhang S",
+    "Xu L"
+   ],
+   "journal": "Ann Surg Oncol",
+   "date": "2026-11-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1245/s10434-026-20902-y",
+   "results": "This meta-analysis included seven studies. 58), and 5-year recurrence-free survival (risk ratio 1.34; 95% CI 1.08-1.67), all favoring surgery.",
+   "conclusion": "Additional surgery offers significant long-term survival benefits for eligible patients with early-stage esophageal cancer. Clinical decision-making should be individualized, and future high-quality studies are needed to further validate its efficacy across diverse populations.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43040169/"
+  }
+ ]
+}

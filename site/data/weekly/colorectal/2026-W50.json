@@ -1,0 +1,138 @@
+{
+ "specialty": "colorectal",
+ "name": "Colorectal surgery",
+ "week": "2026-W50",
+ "range": "7 Dec to 13 Dec 2026",
+ "generated": "2026-12-07T04:38:00Z",
+ "candidates": 19,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43078454",
+   "key": "colorectal-dis",
+   "title": "Analysis populations and clinical interpretation of outcomes in randomised trials of Hartmann's procedure versus primary anastomosis for perforated diverticulitis.",
+   "authors": [
+    "Huerta Gasca KG"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1111/codi.70689",
+   "results": "Early outcomes were generally analysed by initial assignment, whereas later outcomes could be conditioned on survival, stoma formation, reversal, or follow-up availability. In DIVERTI, reported \"reversal\" percentages (65% and 96%) were complements of definitive-stoma proportions among 18-month survivors, not counts of reversal operations.",
+   "conclusion": "In these trials, outcomes used to assess the same surgical decision did not consistently represent the same analysis population or clinical probability. Readers should establish whom each result represents before comparing reversal, stoma-free survival, or reconstructive risk.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078454/"
+  },
+  {
+   "pmid": "43056691",
+   "key": "j-crohns-colitis",
+   "title": "Tools for in vivo assessment of the intestinal epithelial barrier in inflammatory bowel disease: a systematic review.",
+   "authors": [
+    "Vieujean S",
+    "Atreya R",
+    "Buda A",
+    "Caradec J",
+    "Citi S",
+    "Danese S"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-11-07",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/ecco-jcc/jjag186",
+   "results": "Of 12 307 records screened, 124 studies were included: 73 evaluated permeability probes, 30 endogenous biomarkers and 25 invasive techniques, with four studies assessing both permeability probes and endogenous biomarkers. Probe-based testing relies on urinary recovery of orally administered sugars, polyethylene glycols, iohexol, radiolabelled compounds or fluorophores.",
+   "conclusion": "A broad range of functional, molecular and morphological tools is now available. Validating thresholds, standardising outcome measures and better defining barrier healing are the next steps before it can become a therapeutic target.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43056691/"
+  },
+  {
+   "pmid": "43121136",
+   "key": "colorectal-dis",
+   "title": "Randomized controlled trial of the effects of combined resistance and AerobiC exercise on health-related quality of life in patients undergoing first-line chemotherapy for metastatic colorectal cancer (REACH): A trial protocol.",
+   "authors": [
+    "Thomsen SN",
+    "Kassem LA",
+    "Olofsson GH",
+    "Tolver A",
+    "Mikkelsen MK",
+    "Sjöberg S"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Study protocol (no results)",
+   "ev": "l",
+   "oa": true,
+   "doi": "10.1111/codi.70690",
+   "results": "",
+   "conclusion": "The present trial will provide evidence on the effects of exercise on HRQoL in patients with mCRC receiving first-line chemotherapy. The study will contribute to the development of future guidelines regarding exercise for this population.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121136/"
+  },
+  {
+   "pmid": "43121145",
+   "key": "colorectal-dis",
+   "title": "Continuous telemedicine-based monitoring in the postoperative care pathway of colorectal surgery patients: Study protocol for the CONTACT-GRECCAR 21 trial.",
+   "authors": [
+    "Gherras S",
+    "Leclère B",
+    "Riche VP",
+    "Mayol S",
+    "Pierrès C",
+    "Jobert A"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Study protocol (no results)",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1111/codi.70693",
+   "results": "",
+   "conclusion": "The CONTACT trial will assess whether integration of a continuous, human-centred remote monitoring programme into the postoperative care pathway of high-risk colorectal surgery patients can safely reduce cumulative hospitalisation while improving healthcare system efficiency.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121145/"
+  },
+  {
+   "pmid": "43121086",
+   "key": "j-crohns-colitis",
+   "title": "Target-driven management in inflammatory bowel disease: how deep should disease control go?",
+   "authors": [
+    "Dulai PS",
+    "Hanauer SB",
+    "Peyrin-Biroulet L"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-12-01",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": true,
+   "doi": "10.1093/ecco-jcc/jjag178",
+   "results": "",
+   "conclusion": "We review the evidence underpinning each successive target and, critically, the more limited evidence that treating to a deeper target, rather than merely observing it, alters the natural history of disease. We argue that the priority for the next decade is disease control that can be feasibly measured, individualized to patient risk and goals, reliably maintained, and validated through trials of target-driven strategies rather than of targets in isolation.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121086/"
+  }
+ ]
+}

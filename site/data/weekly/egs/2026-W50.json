@@ -1,0 +1,140 @@
+{
+ "specialty": "egs",
+ "name": "Emergency general surgery & trauma",
+ "week": "2026-W50",
+ "range": "7 Dec to 13 Dec 2026",
+ "generated": "2026-12-07T04:38:00Z",
+ "candidates": 9,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43111570",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Implementation of a guideline-informed chest wall trauma pathway was associated with lower critical care burden, concentrated in chest-wall related ventilation: a two-era cohort study.",
+   "authors": [
+    "Sutori D",
+    "Zsoldos P",
+    "Erdelyi LS",
+    "Zavori L",
+    "Harmati IA",
+    "Sreter B"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-30",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03403-1",
+   "results": "42 fewer adjusted ICU days (95% CI, - 5.96 to - 0.88; p = 0.008) despite more severe thoracic injury. 040), not ICU time (p = 0.067).",
+   "conclusion": "Pathway implementation was associated with lower adjusted ICU burden, concentrated in patients ventilated for chest wall injury. Its components were introduced together, so the association cannot be assigned to any single component, including SSRF.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111570/"
+  },
+  {
+   "pmid": "43102615",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform.",
+   "authors": [
+    "Cadière B",
+    "Mercoli H",
+    "Keller DS"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-27",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03396-x",
+   "results": "3] vs. 0] vs. 08), and small bowel obstruction (107.0 [28.0-110.0] vs. 108.0 [90.8-127.5] min, p = 0.54).",
+   "conclusion": "In this preliminary procedure-stratified analysis, Maestro-assisted EGS was associated with shorter surgery times and a trend toward shorter length of stay and lower conversion rates in complex procedures such as colectomy, while maintaining comparable safety outcomes. The platform appeared adaptable across diverse emergency indications and may support minimally invasive approaches in emergency settings.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102615/"
+  },
+  {
+   "pmid": "43052529",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Predicting mortality in pediatric cases with severe traumatic brain injury: is the Eppendorf-Cologne Scale more reliable than Glasgow Coma Scale?",
+   "authors": [
+    "Middelkamp M",
+    "Lefering R",
+    "Czorlich P",
+    "Emami P",
+    "TraumaRegister DGU® of the German Trauma Society (Deutsche Gesellschaft für Unfallchirurgie; DGU)"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-18",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03382-3",
+   "results": "1%) had severe TBI and 476 (8.1%) died in hospital. 791) than ECS (AUROC 0.745, 95% CI 0.731-0.758).",
+   "conclusion": "GCS showed higher discrimination for severe TBI, whereas ECS showed higher discrimination for in-hospital mortality among patients with severe TBI. ECS may provide complementary prognostic information, but its clinical utility and role alongside GCS require prospective evaluation.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43052529/"
+  },
+  {
+   "pmid": "43025392",
+   "key": "injury",
+   "title": "Task-specific gait biomechanics following unilateral iliosacral screw fixation for posterior pelvic ring injury.",
+   "authors": [
+    "Jäckle K",
+    "Kramer M",
+    "Meier MP",
+    "Hawellek T",
+    "Roch PJ",
+    "Homann C"
+   ],
+   "journal": "Injury",
+   "date": "2026-11-12",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": false,
+   "doi": "10.1016/j.injury.2026.113884",
+   "results": "Pelvic rotation during stair climbing was lower in patients (adjusted difference -5.45°, 95% CI -7.98 to -2.92°; within-family FDR-adjusted q = 0.0003). Contralateral pelvic tilt during step crossing was greater (adjusted difference 1.44°, 95% CI 0.46-2.41°; q = 0.011).",
+   "conclusion": "Patients after posterior pelvic ring injury treated with unilateral iliosacral screw fixation showed task-specific differences in pelvic movement during demanding locomotor activities. The findings support including stair and step tasks in functional assessment, but do not establish that fixation caused the observed differences.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43025392/"
+  },
+  {
+   "pmid": "43037693",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Research on the morphology and injury mechanism of pilon fractures.",
+   "authors": [
+    "Chen H",
+    "Wang S",
+    "Shao A",
+    "Sun K"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03388-x",
+   "results": "2%) were male and 38 (19.8%) were female. 38 (12.56) years (range, 14-71 years).",
+   "conclusion": "There is a significant and reproducible association between injury mechanisms and fracture morphology in high-energy Pilon fractures. This mechanism-based morphological characterization may provide an objective reference for preoperative assessment and individualized surgical planning.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43037693/"
+  }
+ ]
+}
