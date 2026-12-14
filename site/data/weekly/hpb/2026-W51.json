@@ -1,0 +1,135 @@
+{
+ "specialty": "hpb",
+ "name": "HPB surgery",
+ "week": "2026-W51",
+ "range": "14 Dec to 20 Dec 2026",
+ "generated": "2026-12-14T05:21:18Z",
+ "candidates": 8,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "42720994",
+   "key": "pancreas",
+   "title": "The Effect of Pancreatic Exocrine Insufficiency and Pancreatic Enzyme Replacement Therapy on Gut Microbiome Composition in Pancreatic Disease: A Prospective Cohort Study.",
+   "authors": [
+    "Halle-Smith JM",
+    "Fung K",
+    "Efstathiou E",
+    "Tovey N",
+    "Stockton J",
+    "Iqbal TH"
+   ],
+   "journal": "Pancreas",
+   "date": "2027-01-01",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": false,
+   "doi": "10.1097/MPA.0000000000002709",
+   "results": "Twenty-five patients with pancreatic disease were included. The abundance of pathogenic bacteria, such as Viridans group Streptococcus and Campylobacter species, was significantly increased in the gut microbiome of patients with PEI compared with those without PEI.",
+   "conclusion": "Treatment with PERT leads to significant changes in the gut microbiome composition of patients with pancreatic disease. Changes include a significant reduction in potentially pathogenic bacteria and so may contribute to the survival benefits seen with PERT treatment in pancreatic disease.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42720994/"
+  },
+  {
+   "pmid": "43167118",
+   "key": "j-hepatol",
+   "title": "Benefits, risks and costs of new drugs for rare and slowly progressive diseases: Lessons to be learned from obeticholic acid.",
+   "authors": [
+    "Lohse AW",
+    "Assis DN",
+    "Negro F",
+    "Carbone M"
+   ],
+   "journal": "J Hepatol",
+   "date": "2026-12-10",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.jhep.2026.10.029",
+   "results": "",
+   "conclusion": "Many of the challenges are not specific to PBC but have wider implications for the study of slowly progressive rare diseases and the use of surrogate markers in drug development. This opinion paper examines the needs, hurdles, failures, and hopes associated with the development of novel therapies for immune-mediated liver diseases.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167118/"
+  },
+  {
+   "pmid": "43161135",
+   "key": "j-hepatol",
+   "title": "Mechanisms of bystander T-cell activation in viral and metabolic liver disease and cirrhosis.",
+   "authors": [
+    "Shin EC",
+    "Rehermann B"
+   ],
+   "journal": "J Hepatol",
+   "date": "2026-12-09",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.jhep.2026.10.033",
+   "results": "",
+   "conclusion": "We discuss the immune cell subsets susceptible to bystander activation, the cytokines and signals that drive it, the mechanisms that restrain it, and the effects of age and sex. Collectively, these findings position bystander T-cell activation as a critical determinant of liver immunopathology and a promising target for therapeutic intervention.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43161135/"
+  },
+  {
+   "pmid": "43103665",
+   "key": "ann-hepatol",
+   "title": "Management of multiorgan failure in acute-on-chronic liver failure.",
+   "authors": [
+    "Farias AQ",
+    "Mattos AZ",
+    "Pedro RA",
+    "Andraus W",
+    "Malbouisson LM"
+   ],
+   "journal": "Ann Hepatol",
+   "date": "2026-11-27",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.aohep.2026.102496",
+   "results": "",
+   "conclusion": "Core therapeutic strategies include prompt identification and treatment of precipitating events -most commonly infections, alcohol-associated hepatitis, gastrointestinal bleeding, and viral reactivation-alongside early, proactive organ support in specialized intensive care settings. The review summarizes contemporary concepts in ACLF and evidence-based approaches to multiorgan failure, nutritional support, and the role of liver transplantation as the definitive therapy for selected patients with severe ACLF, acknowledging persistent challenges related to patient selection, waitlist mortality, and heterogeneous outcomes.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103665/"
+  },
+  {
+   "pmid": "43103666",
+   "key": "ann-hepatol",
+   "title": "The evolving therapeutic landscape in adult chronic cholestatic liver diseases: new agents, novel targets, and unmet needs.",
+   "authors": [
+    "Arnold J",
+    "Arrese M"
+   ],
+   "journal": "Ann Hepatol",
+   "date": "2026-11-27",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.aohep.2026.102497",
+   "results": "",
+   "conclusion": "In both conditions, ileal bile acid transporter (IBAT) inhibitors have emerged as a novel class for the management of cholestatic pruritus. Advances in bile acid signaling and nuclear receptor biology have reshaped therapeutic strategies; however, validation of surrogate biochemical endpoints against long-term clinical outcomes remains a key unmet need.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103666/"
+  }
+ ]
+}

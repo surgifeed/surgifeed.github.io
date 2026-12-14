@@ -1,0 +1,142 @@
+{
+ "specialty": "colorectal",
+ "name": "Colorectal surgery",
+ "week": "2026-W51",
+ "range": "14 Dec to 20 Dec 2026",
+ "generated": "2026-12-14T05:21:18Z",
+ "candidates": 18,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43055788",
+   "key": "int-j-colorectal-dis",
+   "title": "\"Let them do it\": surgeon proficiency level and outcomes after ostomy reversal: a single-center retrospective study and meta-analysis.",
+   "authors": [
+    "Vaghiri S",
+    "Sultani AB",
+    "Uerlichs HR",
+    "Pandkhahi A",
+    "Elmaghraby E",
+    "Abdelsamad A"
+   ],
+   "journal": "Int J Colorectal Dis",
+   "date": "2026-11-19",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s00384-026-05264-x",
+   "results": "In the single-center cohort, postoperative outcomes after ostomy reversal were largely comparable between residents and consultants. Residents more frequently performed direct stoma closure and had shorter operative times, and their patients were discharged sooner.",
+   "conclusion": "Resident-performed ostomy reversal appears safe and feasible when conducted within a structured and supervised training environment. Findings from both the single-center analysis and the meta-analysis support integrating stoma reversal procedures into surgical residency training.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43055788/"
+  },
+  {
+   "pmid": "43035539",
+   "key": "tech-coloproctol",
+   "title": "Quadratus lumborum versus transversus abdominis plane block for postoperative analgesia in laparoscopic colorectal surgery: a systematic review and meta-analysis of randomized controlled trials.",
+   "authors": [
+    "Moqbel I",
+    "Elshabrawi MN",
+    "Tawadros MM",
+    "Abdelmeguid AI",
+    "Shereer FT",
+    "Ei Hilali A"
+   ],
+   "journal": "Tech Coloproctol",
+   "date": "2026-11-15",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10151-026-03405-6",
+   "results": "Four RCTs (n = 419) met the inclusion criteria. 29]. Operative time numerically favored the QL block, but the pooled difference was not statistically significant.",
+   "conclusion": "In laparoscopic colorectal surgery, the QL block shows better opioid-sparing effects and lower pain scores at rest and during movement than the TAP block. Operative time numerically favored the QL block but did not differ significantly between groups.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43035539/"
+  },
+  {
+   "pmid": "42905730",
+   "key": "jama-surg-63cf17",
+   "title": "Subtotal Colectomy vs Total Colectomy for Slow-Transit Constipation: 1-Year Outcomes of the STOPS Randomized Clinical Trial.",
+   "authors": [
+    "Guo M",
+    "Li F",
+    "Bu F",
+    "Cui Z",
+    "Lan H",
+    "Ni L"
+   ],
+   "journal": "JAMA Surg",
+   "date": "2026-12-01",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1001/jamasurg.2026.4932",
+   "results": "A total of 252 participants (mean age, 49.5 years; 221 female [87.7%] and 31 male [12.3%]) were randomized to undergo SC-CRA (n = 126) or TC-IRA (n = 126). 32 (P = .02 for noninferiority).",
+   "conclusion": "In this randomized clinical trial among patients with refractory STC, SC-CRA was noninferior to TC-IRA with respect to the WCS at 12 months, but patient-reported satisfaction at 1 year was higher in the TC-IRA group. Longer-term follow-up is needed.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42905730/"
+  },
+  {
+   "pmid": "43138782",
+   "key": "j-crohns-colitis",
+   "title": "Efficacy and safety of subcutaneous guselkumab induction and maintenance therapy through 1 year in moderately to severely active ulcerative colitis: phase 3 ASTRO study results.",
+   "authors": [
+    "Allegretti JR",
+    "Peyrin-Biroulet L",
+    "Long MD",
+    "Germinaro M",
+    "Baker T",
+    "Alvarez Y"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-12-04",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/ecco-jcc/jjag191",
+   "results": "At week 48, compared with placebo, greater proportions of participants in both the guselkumab 100 mg SC q8w and 200 mg SC q4w groups achieved clinical remission (37% [Δ = 30] and 43% [Δ = 36] vs 7%; both nominal P < .001) and all other outcomes evaluated. 001) or had prior inadequate response/intolerance to one or more of these agents (21% [Δ = 14] and 33% [Δ = 25] vs 7%, respectively; nominal P = .034 and P < .001, respectively).",
+   "conclusion": "These exploratory results suggest that, in participants with moderately to severely active UC, efficacy and safety of a fully SC guselkumab induction and maintenance regimen were sustained up to 1 year.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138782/"
+  },
+  {
+   "pmid": "43121088",
+   "key": "j-crohns-colitis",
+   "title": "Metaforming the next frontier in clinical trial design in inflammatory bowel disease.",
+   "authors": [
+    "Sedano R",
+    "Jairath V"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-12-01",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": true,
+   "doi": "10.1093/ecco-jcc/jjag161",
+   "results": "",
+   "conclusion": "Pragmatic and master-protocol designs, Bayesian methods, biomarker-driven enrichment strategies, decentralized and digitally enabled infrastructure, artificial intelligence, digital twins, and real-world evidence are beginning to reshape how therapies are evaluated and how evidence is generated. This review examines the limitations of conventional trial paradigms, links emerging methods to concrete IBD examples, and considers practical reforms, including more representative eligibility criteria, rational control strategies, standardized corticosteroid and washout approaches, and phase-appropriate regulatory alignment, that may improve trial efficiency, generalizability, and clinical relevance.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121088/"
+  }
+ ]
+}

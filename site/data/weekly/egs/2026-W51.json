@@ -1,0 +1,141 @@
+{
+ "specialty": "egs",
+ "name": "Emergency general surgery & trauma",
+ "week": "2026-W51",
+ "range": "14 Dec to 20 Dec 2026",
+ "generated": "2026-12-14T05:21:18Z",
+ "candidates": 16,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43167790",
+   "key": "scand-j-trauma-resusc-emerg-med",
+   "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies.",
+   "authors": [
+    "Yang LJ",
+    "Ahl E",
+    "Bondesson E",
+    "Wikström E",
+    "Sandqvist K",
+    "Oredsson S"
+   ],
+   "journal": "Scand J Trauma Resusc Emerg Med",
+   "date": "2026-12-07",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1186/s13049-026-01734-x",
+   "results": "Twenty-six studies involving emergency department mTBI populations from Europe and the United States with a total of 16 571 patients were included. 105 µg/L found a sensitivity of 93% (95% CI 86-97%) and specificity 28% (95% CI 23-35%).",
+   "conclusion": "The pooled estimates suggest that GFAP and S100B support the safe rule-out of CT-detectable traumatic intracranial injury in adult ED patients with mTBI, although specificity is modest. UCH-L1 does not add any diagnostic advantages in this setting.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167790/"
+  },
+  {
+   "pmid": "43147283",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Worldwide variation in reported AOFAS Ankle-Hindfoot scores following operative treatment of intra-articular calcaneal fractures: a systematic review and meta-analysis.",
+   "authors": [
+    "Yap S",
+    "Schepers T"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-12-07",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1007/s00068-026-03411-1",
+   "results": "A total of 306 studies (385 study groups; 326 included in the meta-analysis) were analyzed. 0 (95% CI 82.2-83.8). 6) and the lowest point estimate in South America (70.2, 95% CI 61.9-78.6, k = 3 study groups).",
+   "conclusion": "Reported AOFAS scores vary significantly across geographical regions and potentially reflect differences in methodological, surgical, and cultural factors. Regional benchmarking and validated PROMs are essential for reliable international comparison.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147283/"
+  },
+  {
+   "pmid": "42905730",
+   "key": "jama-surg-63cf17",
+   "title": "Subtotal Colectomy vs Total Colectomy for Slow-Transit Constipation: 1-Year Outcomes of the STOPS Randomized Clinical Trial.",
+   "authors": [
+    "Guo M",
+    "Li F",
+    "Bu F",
+    "Cui Z",
+    "Lan H",
+    "Ni L"
+   ],
+   "journal": "JAMA Surg",
+   "date": "2026-12-01",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1001/jamasurg.2026.4932",
+   "results": "A total of 252 participants (mean age, 49.5 years; 221 female [87.7%] and 31 male [12.3%]) were randomized to undergo SC-CRA (n = 126) or TC-IRA (n = 126). 32 (P = .02 for noninferiority).",
+   "conclusion": "In this randomized clinical trial among patients with refractory STC, SC-CRA was noninferior to TC-IRA with respect to the WCS at 12 months, but patient-reported satisfaction at 1 year was higher in the TC-IRA group. Longer-term follow-up is needed.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42905730/"
+  },
+  {
+   "pmid": "42873487",
+   "key": "jama-surg-b707d2",
+   "title": "Safety and Efficacy of Acute Normovolemic Hemodilution in Female Patients: A Secondary Analysis of the ANH Trial.",
+   "authors": [
+    "Pruna A",
+    "Scandroglio AM",
+    "Lei C",
+    "Oriani A",
+    "Di Fazio A",
+    "Pontillo D"
+   ],
+   "journal": "JAMA Surg",
+   "date": "2026-12-01",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1001/jamasurg.2026.4786",
+   "results": "The median (IQR) age of the participants was 62 (54-69) years. The occurrence of allogeneic pRBC transfusion was similar in the ANH and usual care groups (38.8% vs 44.6%, respectively; relative risk [RR], 0.87; 95% CI, 0.69-1.10; P = .24).",
+   "conclusion": "In this post hoc secondary analysis of a randomized clinical trial, ANH was not associated with a reduction in allogeneic pRBC transfusion among women undergoing cardiac surgery and was associated with more frequent intraoperative hypotension and longer ICU and hospital stay. These exploratory findings warrant confirmation in adequately powered studies specifically designed to evaluate female patients undergoing cardiac surgery.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42873487/"
+  },
+  {
+   "pmid": "43170810",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Emergency department-based comparison of inflammatory biomarkers and established scoring systems for mortality prediction in Fournier's gangrene.",
+   "authors": [
+    "Ertürk N",
+    "Ercan FG",
+    "İçme F",
+    "Avcıoğlu G",
+    "Özensoy HS"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-12-11",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03415-x",
+   "results": "A total of 154 patients were included, of whom 32 (20.8%) died during hospitalization. 781), and LRINEC (AUC 0.672, 95% CI 0.568-0.776).",
+   "conclusion": "FGMI had the highest observed AUC, followed by CAR, and demonstrated moderate discrimination for in-hospital mortality. After Holm correction, the AUC of FGMI was significantly higher than those of SII and NLR, while no other pairwise differences remained statistically significant.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170810/"
+  }
+ ]
+}

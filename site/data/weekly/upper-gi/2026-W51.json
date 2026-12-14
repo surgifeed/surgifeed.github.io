@@ -1,0 +1,143 @@
+{
+ "specialty": "upper-gi",
+ "name": "Upper GI & bariatric",
+ "week": "2026-W51",
+ "range": "14 Dec to 20 Dec 2026",
+ "generated": "2026-12-14T05:21:17Z",
+ "candidates": 8,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43179354",
+   "key": "gastric-cancer",
+   "title": "Perioperative chemoimmunotherapy for resectable gastric cancer: patient selection and treatment delivery.",
+   "authors": [
+    "Sugiyama K",
+    "Hattori M",
+    "Chau I",
+    "Kodera Y"
+   ],
+   "journal": "Gastric Cancer",
+   "date": "2026-12-12",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s10120-026-01837-5",
+   "results": "",
+   "conclusion": "However, global convergence of treatments does not resolve issues, such as which patients should enter the perioperative pathway, whether FLOT at the current dose intensity is optimal in the East, and, if so, how the postoperative component can be delivered reliably. This review looks into these issues and proposes four potential remedies for the postoperative treatment-delivery bottleneck: host-directed nutritional and functional optimisation, chemotherapy-sparing postoperative strategies, total neoadjuvant delivery, and postoperative individualisation based on pathological response, ypN status, circulating tumour DNA, and host fitness.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179354/"
+  },
+  {
+   "pmid": "43160372",
+   "key": "j-gastrointest-surg",
+   "title": "Quality Metrics and Benchmark Outcomes After Cytoreductive Surgery for Colorectal Peritoneal Metastases: Redefining Patient Selection in the Post-PRODIGE 7 Era.",
+   "authors": [
+    "Omar MI",
+    "Raafat M",
+    "Mahran MH",
+    "El-Emary AN",
+    "Eltybe HA",
+    "Khalaf LMR"
+   ],
+   "journal": "J Gastrointest Surg",
+   "date": "2026-12-09",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.gassur.2026.102703",
+   "results": "Contemporary patient selection algorithms move beyond anatomical resectability (peritoneal cancer index, distribution of disease and completeness of cytoreduction) to integrate physiological reserve, tumor biology and histology, response to systemic therapy, and institutional expertise for a durable benefit. Quality frameworks built on the standardized morbidity definition and reporting, Textbook Outcomes, and failure-to-rescue offer complementary measures to judge surgical performance, and are essential for cross-trial comparability and continuous quality improvement.",
+   "conclusion": "The cornerstone of effective therapy for CPM remains complete macroscopic cytoreduction delivered within high-volume, multidisciplinary peritoneal malignancy programs, integrated with modern systemic therapy and with selective, individualized use of intraperitoneal chemotherapy. Current state of evidence in CPM supports multidimensional patient selection algorithms, quality metrics and benchmark outcomes after CRS.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160372/"
+  },
+  {
+   "pmid": "43160374",
+   "key": "j-gastrointest-surg",
+   "title": "Is Hiatal Hernia Repair During Laparoscopic Sleeve Gastrectomy Superior to Sleeve Gastrectomy Alone? A Systematic Review and Meta-Analysis of Randomized controlled Trials with Short Term Results.",
+   "authors": [
+    "Mohamed MS",
+    "Youssef MG",
+    "El-Gendy MMA",
+    "Roshdy R",
+    "Alkarghali AF",
+    "Elhadi A"
+   ],
+   "journal": "J Gastrointest Surg",
+   "date": "2026-12-09",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.gassur.2026.102702",
+   "results": "280 participants were randomized (LSG+HHR n=140, LSG alone n=140). Trials had low to moderate risk of bias, with no significant differences in baseline characteristics.",
+   "conclusion": "Concomitant HHR during LSG significantly reduces short-term postoperative GERD severity, with possible slight benefits for weight loss, at the cost of a clinically acceptable longer operative time. These findings support a selective, standardized guided approach to cruroplasty.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43160374/"
+  },
+  {
+   "pmid": "43149801",
+   "key": "surg-endosc-7cd837",
+   "title": "Respiratory outcomes following therapeutic interventions for esophageal achalasia: a scoping review of pneumatic dilation, Heller myotomy, and peroral endoscopic myotomy.",
+   "authors": [
+    "Aiolfi A",
+    "Tamburri G",
+    "Ogliari C",
+    "Bona D",
+    "Bonavina L"
+   ],
+   "journal": "Surg Endosc",
+   "date": "2026-12-07",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s00464-026-13609-4",
+   "results": "Twelve studies were included. Pre-treatment respiratory symptoms affected up to 50% of patients.",
+   "conclusion": "Across observational studies, achalasia-directed treatment was consistently associated with respiratory improvement, supporting esophageal stasis and aspiration as potentially reversible contributors to respiratory morbidity. However, heterogeneous outcome definitions, observational designs, and the absence of comparative and POEM-specific evidence preclude ranking treatment modalities for respiratory recovery.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149801/"
+  },
+  {
+   "pmid": "43112243",
+   "key": "br-j-surg-7cd837",
+   "title": "Multicentre phase II study of neoadjuvant chemotherapy with fluorouracil, leucovorin, oxaliplatin, and docetaxel for resectable oesophageal squamous cell carcinoma.",
+   "authors": [
+    "Matsuda S",
+    "Yamamoto S",
+    "Fukuoka S",
+    "Tsushima T",
+    "Watanabe A",
+    "Kadowaki S"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "Clinical trial",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1093/bjs/znag149",
+   "results": "Of the 54 patients enrolled into the trial, 53 received the planned treatment and were included in this analysis. The pRR was 43% (23/53), meeting the primary end point; pCR (ypStage 0) was observed in 8% (4/53) of patients.",
+   "conclusion": "Neoadjuvant FLOT demonstrated promising efficacy with acceptable tolerability in resectable locally advanced ESCC. Longitudinal ctDNA assessment identifies patients at high risk of recurrence and may support postoperative risk stratification and biomarker-guided treatment strategies.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112243/"
+  }
+ ]
+}
