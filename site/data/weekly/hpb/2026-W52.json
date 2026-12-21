@@ -1,0 +1,145 @@
+{
+ "specialty": "hpb",
+ "name": "HPB surgery",
+ "week": "2026-W52",
+ "range": "21 Dec to 27 Dec 2026",
+ "generated": "2026-12-21T04:03:47Z",
+ "candidates": 9,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43182126",
+   "key": "br-j-surg-7cd837",
+   "title": "Metabolic bariatric surgery in patients with obesity and metabolic dysfunction-associated steatotic liver disease (MASLD): GRADE-based International Federation for the Surgery and Other Therapies for Obesity (IFSO) position statement.",
+   "authors": [
+    "De Luca M",
+    "Pattou F",
+    "Cohen RV",
+    "Aminian A",
+    "Laique S",
+    "Salminen P"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/bjs/znag124",
+   "results": "i. i. 001) of the single available RCT. i. i. 005). i. 001).",
+   "conclusion": "MBS is a safe primary therapeutic tool for patients with obesity and MASLD, appearing to offer superior histological remission and additional systemic benefits compared with non-surgical therapies. Although, due to low quality evidence, this should be regarded as conditional, and adequately powered trials comparing MBS with new OMMs and liver-targeted therapies are needed.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182126/"
+  },
+  {
+   "pmid": "43198849",
+   "key": "j-gastrointest-surg",
+   "title": "Postoperative Weight Loss and Cholelithiasis After Metabolic and Bariatric Surgery: A Systematic Review and Meta-analysis.",
+   "authors": [
+    "Chacón CP",
+    "Gordejuela AGR",
+    "López OG",
+    "Arroyo N",
+    "Hugué A",
+    "Boix SC"
+   ],
+   "journal": "J Gastrointest Surg",
+   "date": "2026-12-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.gassur.2026.102709",
+   "results": "001) and among those undergoing cholecystectomy (four studies; 2,395 participants; g=0.54; 95% confidence interval, 0.33 to 0.75; p=0.004). 48 with cholecystectomy (three studies; 2,310 participants; 1.41 to 5.55); both prediction intervals included zero.",
+   "conclusion": "Greater reported postoperative weight-loss magnitude was associated with imaging-detected cholelithiasis and cholecystectomy, but not conclusively with symptomatic or complicated disease. These associations do not establish prospective or causal effects and should not alone predict individual biliary risk or define a harmful amount or rate of weight loss.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198849/"
+  },
+  {
+   "pmid": "43100239",
+   "key": "j-hepatobiliary-pancreat-sci",
+   "title": "Impact of Pylorus Preservation on Operative Outcomes After Pancreaticoduodenectomy: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.",
+   "authors": [
+    "Rioux A",
+    "Tremblay J",
+    "Diorio C",
+    "Fradet V",
+    "Turcotte S",
+    "Brind'Amour A"
+   ],
+   "journal": "J Hepatobiliary Pancreat Sci",
+   "date": "2026-11-27",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1002/jhbp.70214",
+   "results": "A total of 13 RCTs (1048 patients) were included. There was no significant difference in clinically-significant DGE (4 trials, 497 patients, RR 1.26 [95% CI: 0.67 to 2.35], moderate certainty of evidence).",
+   "conclusion": "Pylorus preservation was not associated with a lower incidence of DGE after pancreaticoduodenectomy. However, some other outcomes were in favor of the pylorus-preserving approach.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43100239/"
+  },
+  {
+   "pmid": "43143195",
+   "key": "ann-hepatol",
+   "title": "Low FIB-4 risk with elevated liver stiffness in MASLD: replicated estimates from two NHANES periods.",
+   "authors": [
+    "Liang H",
+    "Wu X",
+    "Huang S",
+    "Liu Y",
+    "Zheng F"
+   ],
+   "journal": "Ann Hepatol",
+   "date": "2026-12-05",
+   "study_type": "Case report",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.aohep.2026.102499",
+   "results": "Operational MASLD was identified in 2,785 and 1,757 adults. 3 million US adults. 0 kPa had low FIB-4. 8%.",
+   "conclusion": "Low FIB-4 and elevated LSM coexisted in both survey periods, particularly among adults with diabetes. These estimates define the population size and denominator-dependent magnitude of this classification pattern.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143195/"
+  },
+  {
+   "pmid": "42720994",
+   "key": "pancreas",
+   "title": "The Effect of Pancreatic Exocrine Insufficiency and Pancreatic Enzyme Replacement Therapy on Gut Microbiome Composition in Pancreatic Disease: A Prospective Cohort Study.",
+   "authors": [
+    "Halle-Smith JM",
+    "Fung K",
+    "Efstathiou E",
+    "Tovey N",
+    "Stockton J",
+    "Iqbal TH"
+   ],
+   "journal": "Pancreas",
+   "date": "2027-01-01",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": false,
+   "doi": "10.1097/MPA.0000000000002709",
+   "results": "Twenty-five patients with pancreatic disease were included. The abundance of pathogenic bacteria, such as Viridans group Streptococcus and Campylobacter species, was significantly increased in the gut microbiome of patients with PEI compared with those without PEI.",
+   "conclusion": "Treatment with PERT leads to significant changes in the gut microbiome composition of patients with pancreatic disease. Changes include a significant reduction in potentially pathogenic bacteria and so may contribute to the survival benefits seen with PERT treatment in pancreatic disease.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42720994/"
+  }
+ ]
+}

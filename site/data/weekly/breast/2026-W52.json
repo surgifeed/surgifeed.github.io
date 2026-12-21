@@ -1,0 +1,146 @@
+{
+ "specialty": "breast",
+ "name": "Breast surgery",
+ "week": "2026-W52",
+ "range": "21 Dec to 27 Dec 2026",
+ "generated": "2026-12-21T04:03:47Z",
+ "candidates": 5,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43097238",
+   "key": "breast-cancer-res-treat",
+   "title": "Sleep disturbance, pain, anxiety, distress, fatigue, and functional impairment in patients with breast cancer.",
+   "authors": [
+    "Ruddy KJ",
+    "Grzegorczyk V",
+    "Pachman DR",
+    "Mitchell SA",
+    "Black DM",
+    "Smith AW"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-26",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s10549-026-08130-0",
+   "results": "A total of 9,209 patients with breast cancer completed an initial E2C2 survey between March 2019 and January 2023. The proportion with moderate or severe SPPADE symptoms was: 23% moderate and 10% severe for sleep disturbance; 17% moderate and 7% severe for pain; 19% moderate and 8% severe for anxiety; 16% moderate and 6% severe for emotional distress; 26% moderate and 12% severe for fatigue; and 21% moderate and 8% severe for impaired physical function.",
+   "conclusion": "SPPADE symptoms are common in patients with breast cancer, especially in those who are young, non-White, unmarried, unemployed, and more educated. Routine implementation of symptom surveillance and management of these modifiable symptoms is warranted in breast oncology.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097238/"
+  },
+  {
+   "pmid": "43216500",
+   "key": "breast",
+   "title": "Expert recommendations on treatment sequencing strategies for hormone receptor-positive, human epidermal growth factor receptor 2-negative metastatic breast cancer for non-European and non-US regions.",
+   "authors": [
+    "Barrios CH",
+    "Abdelaziz AH",
+    "Lin CH",
+    "Lim E",
+    "Petracci FE",
+    "Cabrera-Galeana PA"
+   ],
+   "journal": "Breast",
+   "date": "2026-12-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.breast.2026.104983",
+   "results": "",
+   "conclusion": "Hence, two virtual steering committee meetings were held in December 2024, each comprising 5 oncologists from Latin America and Middle East and Africa, and 4 from the Asia Pacific region aimed at providing practical recommendations to guide clinicians from non-European and non-US regions in selecting and sequencing treatments across different lines of therapy in the HR+, HER2-negative metastatic BC setting. The treatment recommendations proposed by the expert panel are to support clinicians in integrating evidence-based strategies with patient-centered care.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216500/"
+  },
+  {
+   "pmid": "43205037",
+   "key": "j-plast-reconstr-aesthet-surg-854251",
+   "title": "Enhanced recovery after surgery (ERAS) in autologous breast reconstruction: A systematic review and meta-analysis of postoperative outcomes across BMI categories.",
+   "authors": [
+    "Saeedi D",
+    "Nelissen SH",
+    "Martin E",
+    "Coert JH",
+    "Krijgh DD",
+    "Madu M"
+   ],
+   "journal": "J Plast Reconstr Aesthet Surg",
+   "date": "2026-12-01",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.bjps.2026.11.039",
+   "results": "Twenty-four studies published between 2015-2025 were included, totaling 6292 patients (ERAS n=3668; non-ERAS n=2624). Three studies reported BMI-stratified outcomes.",
+   "conclusion": "ERAS protocols reduce LOS, opioid consumption, and postoperative pain following autologous breast reconstruction. In obese patients, ERAS further shortens LOS.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205037/"
+  },
+  {
+   "pmid": "43097223",
+   "key": "breast-cancer-res-treat",
+   "title": "Long-term oncological outcomes, late side effects, and cosmesis of partial-breast versus whole-breast irradiation for early-stage breast cancer: a systematic review and meta-analysis of randomised controlled trials.",
+   "authors": [
+    "Zhang B",
+    "Kagan S",
+    "Caini S",
+    "Kaidar-Person O",
+    "Choi JI",
+    "Corbin KS"
+   ],
+   "journal": "Breast Cancer Res Treat",
+   "date": "2026-11-26",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1007/s10549-026-08136-8",
+   "results": "Twelve trials including 15,670 women were included. PBI was associated with higher IBTR overall (HR 1.61, 95% confidence interval [CI] 1.08-2.41; p = 0.02; I2 = 71%).",
+   "conclusion": "PBI should not be considered a single treatment approach. Long-term oncological and cosmetic outcomes vary across PBI techniques and fractionation schedules, highlighting the importance of technique-specific evidence.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43097223/"
+  },
+  {
+   "pmid": "43166049",
+   "key": "breast",
+   "title": "Predictive value of molecular alterations for matched targeted therapies in patients with advanced breast cancer: a systematic review and meta-analysis of treatment-by-biomarker interactions.",
+   "authors": [
+    "Di Cosimo S",
+    "Carnevale MG",
+    "Colciago RR",
+    "Appierto V",
+    "Parrino C",
+    "Valenza C"
+   ],
+   "journal": "Breast",
+   "date": "2026-12-08",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.breast.2026.104978",
+   "results": "Thirty RCTs and 17 NRSIs were included, with informative biomarker data for 5175 patients across RCTs. 07), with heterogeneity across therapeutic classes (I2 = 0-91%), and was statistically significant and homogeneous only for AKT inhibitors (interaction HR 0.69, 95% CI 0.59-0.81; I2 = 0).",
+   "conclusion": "This meta-analysis indicates that the predictive value of molecular matching in advanced breast cancer is heterogeneous across therapeutic classes and is most consistent for AKT inhibitors using trial-defined PIK3CA/AKT1/PTEN biomarkers. Broader implementation requires standardized biomarker definitions, assays and trial designs.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43166049/"
+  }
+ ]
+}

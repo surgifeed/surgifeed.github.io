@@ -1,0 +1,145 @@
+{
+ "specialty": "upper-gi",
+ "name": "Upper GI & bariatric",
+ "week": "2026-W52",
+ "range": "21 Dec to 27 Dec 2026",
+ "generated": "2026-12-21T04:03:46Z",
+ "candidates": 11,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43182126",
+   "key": "br-j-surg-7cd837",
+   "title": "Metabolic bariatric surgery in patients with obesity and metabolic dysfunction-associated steatotic liver disease (MASLD): GRADE-based International Federation for the Surgery and Other Therapies for Obesity (IFSO) position statement.",
+   "authors": [
+    "De Luca M",
+    "Pattou F",
+    "Cohen RV",
+    "Aminian A",
+    "Laique S",
+    "Salminen P"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/bjs/znag124",
+   "results": "i. i. 001) of the single available RCT. i. i. 005). i. 001).",
+   "conclusion": "MBS is a safe primary therapeutic tool for patients with obesity and MASLD, appearing to offer superior histological remission and additional systemic benefits compared with non-surgical therapies. Although, due to low quality evidence, this should be regarded as conditional, and adequately powered trials comparing MBS with new OMMs and liver-targeted therapies are needed.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182126/"
+  },
+  {
+   "pmid": "43198849",
+   "key": "j-gastrointest-surg",
+   "title": "Postoperative Weight Loss and Cholelithiasis After Metabolic and Bariatric Surgery: A Systematic Review and Meta-analysis.",
+   "authors": [
+    "Chacón CP",
+    "Gordejuela AGR",
+    "López OG",
+    "Arroyo N",
+    "Hugué A",
+    "Boix SC"
+   ],
+   "journal": "J Gastrointest Surg",
+   "date": "2026-12-16",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.gassur.2026.102709",
+   "results": "001) and among those undergoing cholecystectomy (four studies; 2,395 participants; g=0.54; 95% confidence interval, 0.33 to 0.75; p=0.004). 48 with cholecystectomy (three studies; 2,310 participants; 1.41 to 5.55); both prediction intervals included zero.",
+   "conclusion": "Greater reported postoperative weight-loss magnitude was associated with imaging-detected cholelithiasis and cholecystectomy, but not conclusively with symptomatic or complicated disease. These associations do not establish prospective or causal effects and should not alone predict individual biliary risk or define a harmful amount or rate of weight loss.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198849/"
+  },
+  {
+   "pmid": "43190873",
+   "key": "obes-surg",
+   "title": "Obesity and Ventral Hernia Repair: Risks, Strategies, and the Promise of Emerging Obesity Management Medications.",
+   "authors": [
+    "Sadiq KO",
+    "Ruiz Cota P",
+    "Spurzem GJ",
+    "Broderick RC",
+    "Horgan S"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-12-15",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09083-5",
+   "results": "",
+   "conclusion": "Newer oral formulations and multi-agonist therapies are in development. Future research should focus on individualized, evidence-based strategies to guide preoperative planning and risk reduction in this population.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43190873/"
+  },
+  {
+   "pmid": "43193782",
+   "key": "obes-surg",
+   "title": "Gastric Twist After Sleeve Gastrectomy: A Scoping Review and Provisional Anatomical-Clinical Reporting Framework.",
+   "authors": [
+    "Fernicola A",
+    "Mongardini FM",
+    "Scognamiglio G",
+    "Zucchini N",
+    "Capuozzo V",
+    "Scotti L"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-12-15",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-09099-x",
+   "results": "Twenty-six primary studies were included. GT encompassed a broad spectrum ranging from incidental morphological rotation to symptomatic functional obstruction, fixed adhesional torsion, and complex disease associated with leak, fistula, reflux, hiatal pathology, or revisional anatomy.",
+   "conclusion": "GT should not be regarded as a single form of post-sleeve stenosis. The proposed anatomical-clinical framework is a descriptive, hypothesis-generating reporting tool, not a validated clinical management algorithm; prospective studies must establish its reproducibility and clinical utility.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193782/"
+  },
+  {
+   "pmid": "43184883",
+   "key": "obes-surg",
+   "title": "Effects of Metabolic Bariatric Surgery on Bronchial Asthma Remission, Control, and Lung Function in Patients with Obesity: A Systematic Review and Meta-analysis with GRADE Assessment.",
+   "authors": [
+    "Tawfik AM",
+    "Waleed S",
+    "Al Rouh F",
+    "El-Mezayen MY",
+    "Hussein MA",
+    "Mohamed BH"
+   ],
+   "journal": "Obes Surg",
+   "date": "2026-12-14",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1007/s11695-026-08994-7",
+   "results": "Twenty-eight studies including 6,009 patients were included. Pooled proportions of study-defined asthma resolution were 47% (95% CI 18%-78%) at 6 months, 44% (95% CI 32%-57%) at 1 year, and 42% (95% CI 34%-52%) at ≥ 2 years; these heterogeneous endpoints do not establish confirmed clinical remission.",
+   "conclusion": "Observational evidence suggests improvements in asthma control, quality of life, spirometric measures, and medication use after MBS in people with obesity. Heterogeneous resolution definitions and low-to-very-low certainty evidence preclude conclusions about confirmed clinical remission, causal effectiveness, or disease modification.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184883/"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "specialty": "colorectal",
+ "name": "Colorectal surgery",
+ "week": "2026-W52",
+ "range": "21 Dec to 27 Dec 2026",
+ "generated": "2026-12-21T04:03:47Z",
+ "candidates": 20,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43188668",
+   "key": "colorectal-dis",
+   "title": "Effect of Bariatric Surgery on Anal Incontinence: A Systematic Review and Meta-Analysis.",
+   "authors": [
+    "Mena J",
+    "Elgendy K",
+    "Issa A",
+    "Makram M",
+    "Vaizey C",
+    "Thomas G"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1111/codi.70706",
+   "results": "Thirty studies were included. Twenty-one used an incontinence-specific measure, reporting outcomes on 1919 patients.",
+   "conclusion": "Bariatric surgery has no demonstrable effect on overall AI prevalence, but in patients who are incontinent before surgery it produces a clinically meaningful reduction in severity-the principal finding of this review. Current evidence shows no demonstrable difference between SG and GB.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188668/"
+  },
+  {
+   "pmid": "43078454",
+   "key": "colorectal-dis",
+   "title": "Analysis populations and clinical interpretation of outcomes in randomised trials of Hartmann's procedure versus primary anastomosis for perforated diverticulitis.",
+   "authors": [
+    "Huerta Gasca KG"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1111/codi.70689",
+   "results": "Early outcomes were generally analysed by initial assignment, whereas later outcomes could be conditioned on survival, stoma formation, reversal, or follow-up availability. In DIVERTI, reported \"reversal\" percentages (65% and 96%) were complements of definitive-stoma proportions among 18-month survivors, not counts of reversal operations.",
+   "conclusion": "In these trials, outcomes used to assess the same surgical decision did not consistently represent the same analysis population or clinical probability. Readers should establish whom each result represents before comparing reversal, stoma-free survival, or reconstructive risk.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43078454/"
+  },
+  {
+   "pmid": "43207117",
+   "key": "colorectal-dis",
+   "title": "Low Versus High Ligation of the Inferior Mesenteric Artery and Symptomatic Anastomotic Leakage in Rectal Cancer: An Updated Systematic Review and Meta-Analysis of Randomised Trials.",
+   "authors": [
+    "Choi SJ",
+    "Chae G"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1111/codi.70709",
+   "results": "Nine trials (14 reports) were eligible; five (1019 patients) contributed to the primary outcome. 5%) high-ligation patients (odds ratio 0.83, 95% CI 0.43-1.61, I2 = 0%; 13 fewer per 1000, 95% CI 46 fewer to 45 more).",
+   "conclusion": "The evidence is very uncertain about the effect of IMA ligation level on symptomatic anastomotic leakage; the estimate is consistent with little or no difference, but a clinically relevant benefit or harm cannot be excluded. Ligation level is best chosen on oncological and reconstructive grounds.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43207117/"
+  },
+  {
+   "pmid": "43194504",
+   "key": "colorectal-dis",
+   "title": "Robotic-Assisted Colorectal Surgery Training Guide for Resident Doctors in the UK and Ireland: An ACPGBI Position Statement.",
+   "authors": [
+    "Drami I",
+    "Ali O",
+    "Shakir T",
+    "Yiu A",
+    "Harji D",
+    "Khan J"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Consensus statement",
+   "ev": "g",
+   "oa": false,
+   "doi": "10.1111/codi.70712",
+   "results": "A five-phase pathway is proposed: (1) e-learning, (2) case observation, (3) basic skills development, (4) intensive bedside assistant training and (5) console modular training. The pathway focuses on developing platform-independent core skills, followed by gradual consolidation of those skills on locally available systems.",
+   "conclusion": "This framework is not a formally validated curriculum. It is intended as an adaptable guide for residents, trainers and programme directors, and aims to stimulate prospective evaluation and promote more equitable national planning of RACS training provision.",
+   "questions": [
+    "Who wrote it and how was the evidence graded?",
+    "Which recommendations are strong and which are weak?",
+    "What would change in your unit's practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194504/"
+  },
+  {
+   "pmid": "43121136",
+   "key": "colorectal-dis",
+   "title": "Randomized controlled trial of the effects of combined resistance and AerobiC exercise on health-related quality of life in patients undergoing first-line chemotherapy for metastatic colorectal cancer (REACH): A trial protocol.",
+   "authors": [
+    "Thomsen SN",
+    "Kassem LA",
+    "Olofsson GH",
+    "Tolver A",
+    "Mikkelsen MK",
+    "Sjöberg S"
+   ],
+   "journal": "Colorectal Dis",
+   "date": "2026-12-01",
+   "study_type": "Study protocol (no results)",
+   "ev": "l",
+   "oa": true,
+   "doi": "10.1111/codi.70690",
+   "results": "",
+   "conclusion": "The present trial will provide evidence on the effects of exercise on HRQoL in patients with mCRC receiving first-line chemotherapy. The study will contribute to the development of future guidelines regarding exercise for this population.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121136/"
+  }
+ ]
+}

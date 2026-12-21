@@ -1,0 +1,142 @@
+{
+ "specialty": "egs",
+ "name": "Emergency general surgery & trauma",
+ "week": "2026-W52",
+ "range": "21 Dec to 27 Dec 2026",
+ "generated": "2026-12-21T04:03:47Z",
+ "candidates": 17,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "42242732",
+   "key": "emerg-med-j",
+   "title": "Ambulance offload delays and patient outcomes: a systematic review.",
+   "authors": [
+    "Fouche PF",
+    "Stein C",
+    "Nehme Z",
+    "Strum RP",
+    "Seaman G",
+    "Andrews S"
+   ],
+   "journal": "Emerg Med J",
+   "date": "2026-12-16",
+   "study_type": "Systematic review",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1136/emermed-2025-215483",
+   "results": "Four observational studies (three cohort, one case-control) met inclusion criteria from 420 screened articles, encompassing over 3 26 474 patients across Australia and Canada. Only one study reported a statistically significant increase in 30-day mortality with longer offload times, whereas the others found no difference or inconsistent effects.",
+   "conclusion": "Ambulance offload delays are consistently associated with prolonged ED stays, underscoring their significant operational burden on already strained health systems. However, direct evidence of clinical harm associated with offload delay remains unclear, largely due to methodological limitations and inconsistent definitions.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42242732/"
+  },
+  {
+   "pmid": "43204833",
+   "key": "br-j-surg-b707d2",
+   "title": "Non-operative treatment of uncomplicated acute appendicitis: evaluation of potential cost and resource savings in the Nordic region.",
+   "authors": [
+    "Suominen S",
+    "Haijanen J",
+    "Lund H",
+    "Hurme S",
+    "Kortelainen M",
+    "Salminen P"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1093/bjs/znag157",
+   "results": "The per-patient cost savings associated with initial antibiotic therapy were €2198 compared with laparoscopic appendicectomy. 1 million, with saved operating room (OR) hours ranging from 721 to 3607 h.",
+   "conclusion": "At a societal level, antibiotic therapy for uncomplicated acute appendicitis would result in substantial treatment cost and OR resource savings.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43204833/"
+  },
+  {
+   "pmid": "43184739",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Dynamics of circulating PAD2 and its association with traumatic hemorrhagic shock and multiple organ dysfunction syndrome in severely injured trauma patients: a single-center exploratory study.",
+   "authors": [
+    "Wang Q",
+    "Jin F",
+    "Ye J",
+    "Zhou J",
+    "Wang T"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-12-14",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03410-2",
+   "results": "A total of 604 participants were enrolled, including 348 healthy volunteers and 256 trauma patients (177 with mild-to-moderate trauma and 79 with severe trauma). 5 ng/mL. Serum PAD2 concentrations increased progressively across healthy individuals, mild-to-moderate trauma, severe trauma without shock, and post-traumatic shock (p < 0.0001).",
+   "conclusion": "In this single-center, exploratory observational study, circulating PAD2 was independently associated with traumatic hemorrhagic shock and MODS after adjustment for ISS and GCS; these findings indicate association rather than causality or established clinical utility. Exploratory longitudinal analyses suggested an association between early post-traumatic PAD2 kinetic patterns and MODS risk, although substantial group overlap and inter-individual variability were observed.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43184739/"
+  },
+  {
+   "pmid": "43111570",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Implementation of a guideline-informed chest wall trauma pathway was associated with lower critical care burden, concentrated in chest-wall related ventilation: a two-era cohort study.",
+   "authors": [
+    "Sutori D",
+    "Zsoldos P",
+    "Erdelyi LS",
+    "Zavori L",
+    "Harmati IA",
+    "Sreter B"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-30",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03403-1",
+   "results": "42 fewer adjusted ICU days (95% CI, - 5.96 to - 0.88; p = 0.008) despite more severe thoracic injury. 040), not ICU time (p = 0.067).",
+   "conclusion": "Pathway implementation was associated with lower adjusted ICU burden, concentrated in patients ventilated for chest wall injury. Its components were introduced together, so the association cannot be assigned to any single component, including SSRF.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43111570/"
+  },
+  {
+   "pmid": "43102615",
+   "key": "eur-j-trauma-emerg-surg",
+   "title": "Expanding minimally invasive options in emergency general surgery: a multicentre evaluation of a novel MIS platform.",
+   "authors": [
+    "Cadière B",
+    "Mercoli H",
+    "Keller DS"
+   ],
+   "journal": "Eur J Trauma Emerg Surg",
+   "date": "2026-11-27",
+   "study_type": "Observational study",
+   "ev": "m",
+   "oa": true,
+   "doi": "10.1007/s00068-026-03396-x",
+   "results": "3] vs. 0] vs. 08), and small bowel obstruction (107.0 [28.0-110.0] vs. 108.0 [90.8-127.5] min, p = 0.54).",
+   "conclusion": "In this preliminary procedure-stratified analysis, Maestro-assisted EGS was associated with shorter surgery times and a trend toward shorter length of stay and lower conversion rates in complex procedures such as colectomy, while maintaining comparable safety outcomes. The platform appeared adaptable across diverse emergency indications and may support minimally invasive approaches in emergency settings.",
+   "questions": [
+    "Is the sample representative, and how were patients selected?",
+    "What confounders could explain the result?",
+    "Would this change what you do on Monday?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102615/"
+  }
+ ]
+}
