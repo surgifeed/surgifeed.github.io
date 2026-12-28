@@ -1,0 +1,141 @@
+{
+ "specialty": "hpb",
+ "name": "HPB surgery",
+ "week": "2026-W53",
+ "range": "28 Dec to 3 Jan 2027",
+ "generated": "2026-12-28T04:04:30Z",
+ "candidates": 8,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43234097",
+   "key": "ann-hepatol",
+   "title": "Rewiring Small-RNA Genome Surveillance: The Emerging PIWI-piRNA Axis in HBV-Associated Hepatocarcinogenesis.",
+   "authors": [
+    "Zhao R",
+    "Chen X",
+    "Zhu Y",
+    "Xu Y",
+    "Shen X"
+   ],
+   "journal": "Ann Hepatol",
+   "date": "2026-12-23",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.aohep.2026.102510",
+   "results": "",
+   "conclusion": "Progress depends on biochemical confirmation of PIWI binding, controlled perturbation and rescue experiments, and independent validation in well-characterized HBV cohorts. The review identifies testable mechanisms and practical priorities for evaluating the proposed HBV-piRNA axis in liver cancer.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234097/"
+  },
+  {
+   "pmid": "43234691",
+   "key": "j-hepatol",
+   "title": "Haemostasis in acute-on-chronic liver failure: When inflammation destabilises the rebalanced system.",
+   "authors": [
+    "Jalan R",
+    "Lisman T",
+    "Garcia-Pagan JC",
+    "Northup P",
+    "Villa E"
+   ],
+   "journal": "J Hepatol",
+   "date": "2026-12-23",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.jhep.2026.10.032",
+   "results": "",
+   "conclusion": "Viscoelastic testing and thrombin generation assays are more physiologically informative, and anti-inflammatory strategies offer a rational means of correcting the disturbance at its source. Together, these arguments support a shift from empirical blood product use towards mechanism-based haemostatic assessment and, in future studies, inflammation-directed treatment.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234691/"
+  },
+  {
+   "pmid": "43234692",
+   "key": "j-hepatol",
+   "title": "The next frontier of treatment for hepatic fibrosis: Gene and cell therapies.",
+   "authors": [
+    "Friedman SL",
+    "Forbes SJ",
+    "Keitel V"
+   ],
+   "journal": "J Hepatol",
+   "date": "2026-12-23",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.jhep.2026.11.014",
+   "results": "",
+   "conclusion": "Although most of these approaches remain preclinical or in early clinical development, initial studies highlight both their therapeutic promise and the challenges that remain. This review examines emerging gene- and cell-based strategies for liver fibrosis and considers how precision targeting and cellular reprogramming could transform antifibrotic therapy from slowing scar accumulation toward actively inducing fibrosis resolution and liver regeneration.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43234692/"
+  },
+  {
+   "pmid": "43228641",
+   "key": "j-hepatol",
+   "title": "Obesity management in individuals with MASLD.",
+   "authors": [
+    "Vettor R",
+    "Bettini S",
+    "Frühbeck G",
+    "Bugianesi E",
+    "Aghemo A",
+    "Angeli P"
+   ],
+   "journal": "J Hepatol",
+   "date": "2026-12-22",
+   "study_type": "Review",
+   "ev": "l",
+   "oa": false,
+   "doi": "10.1016/j.jhep.2026.11.005",
+   "results": "",
+   "conclusion": "Finally, to maintain the clinical benefits of therapy for both obesity and MASLD, long-term adherence and personalised treatment based on each patient's history of obesity and liver disease are essential. To this end, a dedicated clinical setting and an interdisciplinary team are crucial.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228641/"
+  },
+  {
+   "pmid": "43182126",
+   "key": "br-j-surg-7cd837",
+   "title": "Metabolic bariatric surgery in patients with obesity and metabolic dysfunction-associated steatotic liver disease (MASLD): GRADE-based International Federation for the Surgery and Other Therapies for Obesity (IFSO) position statement.",
+   "authors": [
+    "De Luca M",
+    "Pattou F",
+    "Cohen RV",
+    "Aminian A",
+    "Laique S",
+    "Salminen P"
+   ],
+   "journal": "Br J Surg",
+   "date": "2026-11-30",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/bjs/znag124",
+   "results": "i. i. 001) of the single available RCT. i. i. 005). i. 001).",
+   "conclusion": "MBS is a safe primary therapeutic tool for patients with obesity and MASLD, appearing to offer superior histological remission and additional systemic benefits compared with non-surgical therapies. Although, due to low quality evidence, this should be regarded as conditional, and adequately powered trials comparing MBS with new OMMs and liver-targeted therapies are needed.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182126/"
+  }
+ ]
+}

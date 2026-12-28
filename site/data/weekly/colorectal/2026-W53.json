@@ -1,0 +1,142 @@
+{
+ "specialty": "colorectal",
+ "name": "Colorectal surgery",
+ "week": "2026-W53",
+ "range": "28 Dec to 3 Jan 2027",
+ "generated": "2026-12-28T04:04:30Z",
+ "candidates": 23,
+ "window_days": 30,
+ "papers": [
+  {
+   "pmid": "43113820",
+   "key": "surg-endosc-63cf17",
+   "title": "Robot-assisted versus laparoscopic surgery for pelvic malignancy: oncologic outcomes and the fragility of the survival signal. A systematic review and meta-analysis of 199 studies.",
+   "authors": [
+    "Choi SJ",
+    "Chae G"
+   ],
+   "journal": "Surg Endosc",
+   "date": "2026-11-30",
+   "study_type": "Meta-analysis",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1007/s00464-026-13591-x",
+   "results": "We included 199 studies (rectal 102, prostate 35, endometrial 35, cervical 20, bladder 7), only ten randomized. 99), and major morbidity (OR 0.79, 0.71-0.87).",
+   "conclusion": "The favorable oncologic association of robotic pelvic surgery rests on very low-certainty, largely observational evidence and is sensitive to how confounding and small-study bias are modeled; for overall survival, the randomized and precision-effect estimates are compatible with no meaningful difference. The findings concern oncologic endpoints only and are disease-specific.",
+   "questions": [
+    "Was the search comprehensive and reproducible?",
+    "How heterogeneous were the included studies?",
+    "Is the pooled result applicable to your practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43113820/"
+  },
+  {
+   "pmid": "43216054",
+   "key": "int-j-colorectal-dis",
+   "title": "Patient-reported outcomes in rigid versus flexible rectoscopy-a randomized controlled trial.",
+   "authors": [
+    "Rolinger J",
+    "Miller J",
+    "Wilhelm P",
+    "Ritz L",
+    "Falch C",
+    "Kirschniak A"
+   ],
+   "journal": "Int J Colorectal Dis",
+   "date": "2026-12-19",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1007/s00384-026-05293-6",
+   "results": "Forty-eight patients were randomized. 03). 003), RR a shorter examination duration (median 86 vs 137 s; difference 41 s, 95 % CI 15-87; p = 0.004).",
+   "conclusion": "RR and FR show comparably low pain, high acceptability, and similar overall visualization. Equivalence was not formally tested.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216054/"
+  },
+  {
+   "pmid": "42905730",
+   "key": "jama-surg-63cf17",
+   "title": "Subtotal Colectomy vs Total Colectomy for Slow-Transit Constipation: 1-Year Outcomes of the STOPS Randomized Clinical Trial.",
+   "authors": [
+    "Guo M",
+    "Li F",
+    "Bu F",
+    "Cui Z",
+    "Lan H",
+    "Ni L"
+   ],
+   "journal": "JAMA Surg",
+   "date": "2026-12-01",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": true,
+   "doi": "10.1001/jamasurg.2026.4932",
+   "results": "A total of 252 participants (mean age, 49.5 years; 221 female [87.7%] and 31 male [12.3%]) were randomized to undergo SC-CRA (n = 126) or TC-IRA (n = 126). 32 (P = .02 for noninferiority).",
+   "conclusion": "In this randomized clinical trial among patients with refractory STC, SC-CRA was noninferior to TC-IRA with respect to the WCS at 12 months, but patient-reported satisfaction at 1 year was higher in the TC-IRA group. Longer-term follow-up is needed.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42905730/"
+  },
+  {
+   "pmid": "43138782",
+   "key": "j-crohns-colitis",
+   "title": "Efficacy and safety of subcutaneous guselkumab induction and maintenance therapy through 1 year in moderately to severely active ulcerative colitis: phase 3 ASTRO study results.",
+   "authors": [
+    "Allegretti JR",
+    "Peyrin-Biroulet L",
+    "Long MD",
+    "Germinaro M",
+    "Baker T",
+    "Alvarez Y"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-12-04",
+   "study_type": "RCT",
+   "ev": "s",
+   "oa": false,
+   "doi": "10.1093/ecco-jcc/jjag191",
+   "results": "At week 48, compared with placebo, greater proportions of participants in both the guselkumab 100 mg SC q8w and 200 mg SC q4w groups achieved clinical remission (37% [Δ = 30] and 43% [Δ = 36] vs 7%; both nominal P < .001) and all other outcomes evaluated. 001) or had prior inadequate response/intolerance to one or more of these agents (21% [Δ = 14] and 33% [Δ = 25] vs 7%, respectively; nominal P = .034 and P < .001, respectively).",
+   "conclusion": "These exploratory results suggest that, in participants with moderately to severely active UC, efficacy and safety of a fully SC guselkumab induction and maintenance regimen were sustained up to 1 year.",
+   "questions": [
+    "Was allocation random and concealed?",
+    "Was the primary outcome clinically relevant, and was follow-up complete?",
+    "Does the trial population match your patients?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43138782/"
+  },
+  {
+   "pmid": "43222284",
+   "key": "j-crohns-colitis",
+   "title": "Position statement on \"Intestinal ultrasound in IBD-harmonization and standardization\".",
+   "authors": [
+    "Maaser C",
+    "Bhatnagar G",
+    "Verstockt B",
+    "Allocca M",
+    "Wilkens R",
+    "Burisch J"
+   ],
+   "journal": "J Crohns Colitis",
+   "date": "2026-12-04",
+   "study_type": "Consensus statement",
+   "ev": "g",
+   "oa": false,
+   "doi": "10.1093/ecco-jcc/jjag200",
+   "results": "Thirty-eight statements were agreed upon. Recommendations addressing technical aspects, ranging from equipment requirements to machine settings, aim to ensure high-quality examinations.",
+   "conclusion": "These ECCO Statements provide a practical framework for harmonizing and standardizing the use of IUS in IBD, with the aim of ensuring consistent, high-quality examinations and care for patients with IBD.",
+   "questions": [
+    "Who wrote it and how was the evidence graded?",
+    "Which recommendations are strong and which are weak?",
+    "What would change in your unit's practice?"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43222284/"
+  }
+ ]
+}
